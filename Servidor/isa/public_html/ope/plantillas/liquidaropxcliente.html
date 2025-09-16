@@ -1,0 +1,47 @@
+<form name="liquidarxcliente" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['TXT_ERRORES'] </td>
+    </tr>
+    <tr>
+      <td width="64" height="30" class="celdatextoresaltado">Cliente:</td>
+      <td colspan="-2" class="celdatextoresaltado">$APARSEAR['ID_CLIENTE'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Parada:</td>
+      <td width="391" colspan="-2" class="celdatextoresaltado">$APARSEAR['PARADA'] </td>
+    </tr>
+	<tr>
+	  <td class="celdatextoresaltado">$APARSEAR['TITULO_DEPTO_CLI'] </td>
+      <td width="391" colspan="-2" class="celdatextoresaltado">$APARSEAR['DEPTO_CLI'] </td>
+    </tr>	 
+    <tr>
+      <td colspan="2" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON_CHECK'] $APARSEAR['BOTON_UNCHECK']</div></td>
+    </tr>
+ </table>
+  <table border="0" cellpadding="5">								
+    <tr>
+      <td  class="celdatextoresaltado"> <div align="center">
+           $APARSEAR['LISTADO_GENERICO']
+        </div></td>
+    </tr>
+    <tr>
+      <td  class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+    </tr>
+  </table>
+</form>
+<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script>
+	$(document).ready(function() {
+		$('#id_cliente').select2();
+
+	});
+	
+	window.onpageshow = function() { 
+		$('#id_cliente').select2();
+
+	};
+	
+</script>

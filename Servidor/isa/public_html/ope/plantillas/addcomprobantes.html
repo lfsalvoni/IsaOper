@@ -1,0 +1,233 @@
+<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<SCRIPT language="JavaScript" type="text/javascript"><!--
+	function sum_importes()
+	{
+		var sumatoria=0;
+		for (var i=0;i<document.addcomprobantes.h_cantrenglones.value  ;i++)
+		{
+			convertida = eval("document.addcomprobantes.importe_fact_"+i+".value");
+			if ((convertida == null) || (convertida == 'undefined') || (convertida == '')) {
+				sumatoria+=0;
+				}else{  
+				//convertida=convertida.split(".").join("");
+				//convertida=convertida.split(",").join(".");
+				
+				sumatoria+=parseFloat(convertida);
+			}
+			//sumatoria=sumatoria + parsefloat(eval("document.addcomprobantes.importe_fact_"+i+".value"));
+		}
+		document.addcomprobantes.importe_factura_ingresado.value=  Math.round(sumatoria*Math.pow(10,2))/Math.pow(10,2);;
+		
+	}
+	//-->
+	
+	$(document).ready(function() {
+		$('#cb_reclamo').change(function() {
+			if (this.checked) {
+				$('#cb_aprobado').prop('checked', false);
+			}
+		});
+		
+		$('#cb_aprobado').change(function() {
+			if (this.checked) {
+				$('#cb_reclamo').prop('checked', false);
+			}
+		});
+	});
+	
+</script>
+<form name="addcomprobantes" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+	<table width="100%" border="0" cellpadding="5">
+		<tr>
+			<td colspan="4"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+		</tr>
+		<tr>
+			<td width="24%" class="celdatextoresaltado">Nro. Operación:</td>
+			<td width="29%" class="celdatextoresaltado"><div align="left">$APARSEAR['NRO_EXT_OPERACION']</div></td>
+			<td width="6%" class="celdatextoresaltado">Buque:</td>
+			<td width="41%" class="celdatextoresaltado"><div align="left">$APARSEAR['BUQUE']</div></td>
+		</tr>
+		<tr>
+			<td class="celdatextoresaltado">Cliente:</td>
+			<td class="celdatextoresaltado"><div align="left">$APARSEAR['CLIENTE']</div></td>
+			<td class="celdatextoresaltado">Estado:</td>
+			<td class="celdatextoresaltado">$APARSEAR['DESC_ESTADO_ACTUAL']</td>
+		</tr>
+		<tr>
+			<td height="29" colspan="4" class="celdatextoresaltado"><hr></td>
+		</tr>
+		<tr>
+			<td class="celdatextoresaltado">Sucursal:</td>
+			<td class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+			<td class="celdatextoresaltado">&nbsp;</td>
+			<td class="celdatextoresaltado"><div align="left"></div></td>
+		</tr>
+		<tr>
+			<td class="celdatextoresaltado">Proveedor:</td>
+			<td class="celdatextoresaltado">$APARSEAR['PROVEEDOR']</td>
+			<td class="celdatextoresaltado">Puerto:</td>
+			<td class="celdatextoresaltado">$APARSEAR['PUERTO']</td>
+		</tr>
+		<tr>
+			<td class="celdatextoresaltado">O/C:</td>
+			<td class="celdatextoresaltado">$APARSEAR['OC']</td>
+			<td class="celdatextoresaltado">&nbsp;</td>
+			<td class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+			<td colspan="4" class="celdatextoresaltado"><div align="left"><hr></div></td>
+		</tr>
+		<tr>
+			<td colspan="4" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+	</table>
+	<table border="0" width="95%" >
+		<tr>
+			<td valign="top" style="width: 35%;">	
+				<table border="0" cellpadding="5">
+					<tr>
+						<td class="celdatextoresaltado" colspan="2">Comprobante:</td>
+						<td class="celdatextoresaltado" colspan="2">$APARSEAR['TIPO_COMP']</td>
+					</tr>
+					<tr>
+						<td class="celdatextoresaltado" colspan="2">C&oacute;digo de Barras: </td>
+						<td class="celdatextoresaltado" colspan="2">$APARSEAR['COD_BARRAS']</td>
+					</tr>
+					<tr>
+						<td class="celdatextoresaltado" colspan="2">Nro.:</td>
+						<td class="celdatextoresaltado" colspan="2">$APARSEAR['N_COMP']</td>
+					</tr>
+					<tr>
+						<td class="celdatextoresaltado" colspan="2">Tipo Comprobante:</td>
+						<td class="celdatextoresaltado" colspan="2">$APARSEAR['COD_COMP']</td>
+					</tr>
+					<tr>
+						<td class="celdatextoresaltado" colspan="2">Fecha Emisi&oacute;n: </td>
+						<td class="celdatextoresaltado" colspan="2">$APARSEAR['FECHA_EMIS']</td>
+					</tr>
+					<tr>
+						<td class="celdatextoresaltado" colspan="2">Moneda:</td>
+						<td class="celdatextoresaltado" colspan="2">$APARSEAR['MON_CTE']</td>
+					</tr>
+					<tr>
+						<td class="celdatextoresaltado" colspan="2">Cotizaci&oacute;n:</td>
+						<td class="celdatextoresaltado" colspan="2">$APARSEAR['COTIZACION']</td>
+					</tr>
+					<tr>
+						<td class="celdatextoresaltado" colspan="2">Importe Total:</td>
+						<td class="celdatextoresaltado" colspan="2">$APARSEAR['IMPORTE']</td>
+					</tr>
+                    <tr>
+                        <td class="celdatextoresaltado">&nbsp;</td>
+                        <td class="celdatextoresaltado">&nbsp;</td>
+                    </tr>
+					<tr>
+                        <td class="celdatextoresaltado" colspan="2">Reclamo:</td>
+                        <td class="celdatextoresaltado" colspan="2"> <input name="cb_reclamo" type="checkbox" id="cb_reclamo"></td>
+                    </tr>
+                    <tr>
+                        <td class="celdatextoresaltado" colspan="2">Aprobado:</td>
+                        <td class="celdatextoresaltado" colspan="2">$APARSEAR['CB_APROBADO']</td>
+                    </tr>
+                    <tr>
+                        <td class="celdatextoresaltado">&nbsp;</td>
+                        <td class="celdatextoresaltado">&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td class="celdatextoresaltado">&nbsp;</td>
+                        <td class="celdatextoresaltado">&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_PERC_IB']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['COD_CUENTA_IB']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_IMP_IB']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['IMPORTE_IB']</td>
+                    </tr>
+                    <tr>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_PERC_IB2']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['COD_CUENTA_IB2']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_IMP_IB2']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['IMPORTE_IB2']</td>
+                    </tr>
+                    <tr>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_PERC_IB3']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['COD_CUENTA_IB3']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_IMP_IB3']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['IMPORTE_IB3']</td>
+                    </tr>
+                    <tr>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_PERC_IVA']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['COD_CUENTA_IVA']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_IMP_PIVA']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['IMPORTE_IVA_PERC']</td>
+                    </tr>
+                    <tr>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_PERC_GCIA']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['COD_CUENTA_PERC_GCIA']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['TIT_IMP_PERC_GCIA']</td>
+                        <td class="celdatextoresaltado">$APARSEAR['IMPORTE_PERC_GCIA']</td>
+                    </tr>
+
+					<tr>
+						<td colspan="4" class="celdatextoresaltado">&nbsp;</td>
+					</tr>
+				</table>
+			</td>
+			<td valign="top" style="width: 65%;">
+				<div align="center">$APARSEAR['PREVIEW_PDF']</div>
+			</td>
+		</tr>
+	</table>
+	<table width="100%" border="0" cellpadding="5">
+		<tr>
+			<td colspan="4" class="celdatextoresaltado"><div align="center">$APARSEAR['TABLA_ITEMS_OC']</div></td>
+		</tr>
+		<tr>
+			<td colspan="4" class="celdatextoresaltado"><div align="center"></div></td>
+		</tr>
+		<tr valign="bottom">
+			<td colspan="4" height="50"><div align="center"><span class="celdatextoresaltado">$APARSEAR['BOTON']</span></div></td>
+		</tr>
+		<tr valign="bottom">
+			<td colspan="4" height="50"><div align="center"></div></td>
+		</tr>
+	</table>
+</form>
+
+<script>
+	document.getElementById('cod_barras').addEventListener('input', function() {
+		const codBarras = this.value; 
+		const idSucursal = document.getElementById('id_sucursal_hidden').value; 
+
+		if (codBarras) { 
+			fetch(`/cgi-bin/ope/ope_cargarcomprobantes.cgi?action=getComprobanteData&cod_barras=${codBarras}&id_sucursal_hidden=${idSucursal}`)
+				.then(response => response.json()) // si viene un json
+				.then(data => {
+					if (data) {
+					// console.log(data);
+					//alert(data.img_src);
+						const pdfViewer = document.getElementById('pdfViewer');
+						if (data.img_src) {
+							pdfViewer.src = `/share/scripts/viewerjs-0.5.8/ViewerJS/?zoom=1.10#${data.img_src}`; 
+							pdfViewer.style.display = 'block'; 
+						} else {
+							pdfViewer.style.display = 'none'; 
+						}
+
+						
+						document.getElementById('n_comp').value = data.nro_comp; 
+						//document.getElementById('fecha_emis').value = data.fecha_emis; 
+
+					}
+				})
+				.catch(error => {
+					console.error('Error al obtener los datos del comprobante:', error);
+					document.getElementById('pdfViewer').style.display = 'none'; 
+				});
+		} else {
+			document.getElementById('pdfViewer').style.display = 'none';
+		}
+	});
+</script>

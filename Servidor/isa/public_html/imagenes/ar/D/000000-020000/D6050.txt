@@ -1,0 +1,10 @@
+Navi:
+
+Los tarifarios son por season,
+Se pueden clonar de cliente a cliente o temporada
+Tabla con rangos de temporadas
+
+
+Un trigger hist con las tarifas
+
+ABM temporadas?

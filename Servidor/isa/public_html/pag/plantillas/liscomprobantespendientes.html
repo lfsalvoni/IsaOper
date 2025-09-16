@@ -1,0 +1,76 @@
+<form name="pag_comprobantes" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="2"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Exclusiones:</td>
+      <td class="celdatextoresaltado"><input type="checkbox" name="cb_exclusiones" id="cb_exclusiones" /></td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['PROVEE_EXC']</td>
+	  <td class="celdatextoresaltado">Administ.:</td>
+      <td class="celdatextoresaltado"><input type="checkbox" name="cb_adm" id="cb_adm" /></td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['PROVEE_ADM']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">SubAgentes Locales:</td>
+      <td class="celdatextoresaltado"><input type="checkbox" name="cb_subal" id="cb_subal" /></td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['PROVEE_SUBAL']</td>
+	  <td class="celdatextoresaltado">SubAgentes del ext.:</td>
+      <td class="celdatextoresaltado"><input type="checkbox" name="cb_subae" id="cb_subae" /></td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['PROVEE_SUBAE']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Prov. Operativos</td>
+      <td class="celdatextoresaltado"><input type="checkbox" name="cb_ope" id="cb_ope" /></td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['PROVEE_OPE']</td>
+	   <td class="celdatextoresaltado">Prov. del Ext:</td>
+      <td class="celdatextoresaltado"><input type="checkbox" name="cb_ext" id="cb_ext" /></td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['PROVEE_EXT']</td>
+    </tr>
+	 <tr>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="celdatextoresaltado">Proveedor:</td>
+      <td colspan="3" class="celdatextoresaltado">$APARSEAR['PROVEE']</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+	 <tr>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr>
+       <td colspan="2" class="celdatextoresaltado">Vencidas:</td>
+      <td  colspan="5" class="celdatextoresaltado"><input type="checkbox" name="cb_vencidas" id="cb_vencidas" /></td>
+	</tr>
+	<tr>
+      <td colspan="2" class="celdatextoresaltado">Excluir Reclamos:</td>
+      <td  colspan="5" class="celdatextoresaltado"><input type="checkbox" name="cb_reclamos" id="cb_reclamos" /></td>
+    </tr>
+    <tr>
+      <td colspan="2" class="celdatextoresaltado">Fecha Desde:</td>
+      <td colspan="5" class="celdatextoresaltado">$APARSEAR['FECHA_DESDE']</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="celdatextoresaltado">Fecha Hasta:</td>
+      <td colspan="5" class="celdatextoresaltado">$APARSEAR['FECHA_HASTA']</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="celdatextoresaltado">Tipo Comprobantes:</td>
+      <td colspan="5" class="celdatextoresaltado">$APARSEAR['T_COMPS']</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="celdatextoresaltado">Estado:</td>
+      <td colspan="5" class="celdatextoresaltado">$APARSEAR['ESTADO_PAGO']</td>
+    </tr>
+	 <tr>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="3" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+    </tr>
+  </table>
+</form>

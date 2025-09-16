@@ -1,0 +1,33 @@
+<form name="filtrosdeuda" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Sucursal:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL'] </td>
+    </tr>
+	
+    <tr>
+      <td class="celdatextoresaltado">Fecha:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['FECHA_REFERENCIA']</td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Estado:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['CB_RECLAMO']</td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Tipo Proveedor:</td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['TIPO_PROVEE']</td>
+	  <td class="celdatextoresaltado">$APARSEAR['TITULO_ADM']</td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['CB_ADM']</td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Salida:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['CB_SALIDA']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON'] <span class="mensajeerror">$APARSEAR['SCRIPT_COMBOS']</span> </div></td>
+    </tr>
+  </table>
+</form>

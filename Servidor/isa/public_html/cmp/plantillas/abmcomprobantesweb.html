@@ -1,0 +1,184 @@
+$APARSEAR['BOTONERA']
+<form name="cotizacion" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+<table border="0" width="100%" cellpadding="5">
+  <tr>
+	<td width="600px" valign="top">
+		<div style="padding-top: 25px;" align="center">$APARSEAR['PREVIEW']</div>
+	</td>
+	<td valign="top">	
+	  <table border="0" width="100%" cellpadding="2">
+		<tr>
+		  <td colspan="2"><div id="errores" class="mensajeerror">
+			<p>$APARSEAR['TXT_ERRORES']</p>
+			</div></td>
+		</tr>
+		<tr>
+		  <td width="75" height="40" class="celdatextoresaltado">Comprobante:</td>
+		  <td width="219" class="celdatextoresaltado">$APARSEAR['ID_COMPROBANTE']</td>
+		  <td class="celdatextoresaltado">Estado: </td>
+		  <td colspan="2" class="celdatextoresaltado">$APARSEAR['COD_ESTADO']</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="40" class="celdatextoresaltado">Sucursal:</td>
+		  <td class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+		  <td class="celdatextoresaltado">Operaci&oacute;n:</td>
+		  <td colspan="2" class="celdatextoresaltado">$APARSEAR['OPERACION']</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="40" class="celdatextoresaltado">Fecha de Emisi&oacute;n: </td>
+		  <td class="celdatextoresaltado">$APARSEAR['FECHA_EMISION']</td>
+		  <td class="celdatextoresaltado">Buque:</td>
+		  <td colspan="2" class="celdatextoresaltado">$APARSEAR['BUQUE']</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>    
+		<tr>
+		  <td height="40" class="celdatextoresaltado">Tipo Comprobante AFIP: </td>
+		  <td class="celdatextoresaltado">$APARSEAR['ID_TIPO_COMP_AFIP']</td>
+		  <td height="40" class="celdatextoresaltado">Tipo Comprobante: </td>
+		  <td class="celdatextoresaltado">$APARSEAR['TIPO_COMPROBANTE']</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td class="celdatextoresaltado">Nro Comp.: </td>
+		  <td colspan="2" class="celdatextoresaltado">$APARSEAR['NRO_COMPROBANTE']</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="40" class="celdatextoresaltado">Moneda: </td>
+		  <td class="celdatextoresaltado"> $APARSEAR['MONEDA']</td>
+		  <td class="celdatextoresaltado">Cotizaci&oacute;n: </td>
+		  <td colspan="2" class="celdatextoresaltado">$APARSEAR['COTIZACION']</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="40" class="celdatextoresaltado">Importe total: </td>
+		  <td class="celdatextoresaltado"> $APARSEAR['IMPORTE_TOTAL']</td>
+		  <td height="29" class="celdatextoresaltado">QR: </td>
+		  <td class="celdatextoresaltado">$APARSEAR['QR']</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="40" class="celdatextoresaltado">Impuestos: </td>
+		  <td colspan="4" class="celdatextoresaltado">$APARSEAR['TABLA_IMPUESTOS']</td>
+		</tr>
+		<BR>
+		<tr>
+		  <td height="40" class="celdatextoresaltado"></td>
+											   
+											   
+		  <td colspan="4" class="celdatextoresaltado">$APARSEAR['TABLA_CARGA_IMPUESTOS']</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="40" class="celdatextoresaltado">Proveedor: </td>
+		  <td colspan="4" class="celdatextoresaltado"> $APARSEAR['COD_PROVEE']</td>
+		</tr>
+		<tr>
+		  <td height="29" class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td class="celdatextoresaltado">&nbsp;</td>
+		  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+		</tr>
+		<tr>
+		  <td height="40" class="celdatextoresaltado">Observaciones: </td>
+		  <td colspan="4" class="celdatextoresaltado">$APARSEAR['OBSERVACIONES']</td>
+		</tr>
+	  </table>
+	</td>
+  </tr>
+	<tr>
+	  <td height="29" colspan="2" class="celdatextoresaltado">&nbsp;</td>
+	</tr>
+	<tr valign="bottom">
+	  <td colspan="2" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+	</tr>
+</table>
+</form>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+<script>
+	$(document).ready(function() {
+        $('#operacion').select2();
+
+        $('#operacion').on('select2:open', function() {
+            document.querySelector('.select2-search__field').focus();
+        });	});
+	
+	window.onpageshow = function() { 
+        $('#operacion').select2();
+
+        $('#operacion').on('select2:open', function() {
+            document.querySelector('.select2-search__field').focus();
+        });
+	};
+	
+	
+</script>
+
+
+<script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            const buttons = document.querySelectorAll('.botonform');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(event) {
+                    setTimeout(() => {
+                        buttons.forEach(btn => btn.disabled = true);
+                    }, 0);
+                });
+            });
+        });
+</script>

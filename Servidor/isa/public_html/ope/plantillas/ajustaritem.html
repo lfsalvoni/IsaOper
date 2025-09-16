@@ -1,0 +1,72 @@
+<form name="itemcotizacion" id="itemcotizacion" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="5"><div id="errores" class="mensajeerror">$APARSEAR['BOTONERA_PL']</div></td>
+    </tr>
+    <tr>
+      <td colspan="5"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td colspan="5"><span class="mensajeerror">$APARSEAR['LINK_OPERACION']</span></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Sucursal:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+    </tr>
+    <tr>
+      <td width="172" class="celdatextoresaltado">Preliquidacion: </td>
+      <td width="4160" colspan="4" class="celdatextoresaltado"> $APARSEAR['ID_PRELIQUIDACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Operacion:</td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['NRO_EXT_OPERACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Cliente: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['DESC_CLIENTE'] $APARSEAR['LINK_CLIENTE']</td>
+    </tr>
+	<tr valign="bottom">
+      <td colspan="2" height="33"><div align="center">$APARSEAR['BOTON_CHECK'] $APARSEAR['BOTON_UNCHECK'] $APARSEAR['BOTON_BORRAR']</div></td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">$APARSEAR['TIT_DEPTO'] </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['NOMBRE_DEPTO']</td>
+    </tr>
+    <tr>
+      <td colspan="5" class="celdatextoresaltado"><div align="center">$APARSEAR['TABLA']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Item: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['ID_ITEM']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Importe: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['IMPORTE']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_COTIZACION']  $APARSEAR['ID_OPERACION']  $APARSEAR['ID_CLIENTE']$APARSEAR['H_ID_SUCURSAL']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="5" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+    </tr>
+  </table>
+</form>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var botonBorrar = document.getElementById('boton_borrar');
+        if (botonBorrar) {
+            botonBorrar.addEventListener('click', function() {
+                var form = document.getElementById('itemcotizacion');
+                if (form) {
+                    form.action = '/cgi-bin/ope/ope_liscomprobantes.cgi?action=borrar_items';
+                    form.submit();
+                } else {
+                    console.error('Formulario no encontrado');
+                }
+            });
+        } else {
+            console.error('Botón no encontrado');
+        }
+    });
+</script>

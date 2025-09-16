@@ -1,0 +1,54 @@
+<form name="tarifaview" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table width="100%" border="0" cellpadding="5">
+    <tr>
+      <td colspan="6"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+	<tr>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['BOTONERA']</td>
+    </tr>
+    <tr>
+	  <td class="celdatextoresaltado">Client: $APARSEAR['CLIENTE']</td>
+	  <td  class="celdatextoresaltado">User create: $APARSEAR['USUARIO_ALTA']</td>
+      <!--td colspan="2" class="celdatextoresaltado">Name:</td>
+      <td colspan="2" class="celdatextoresaltado"><div align="left">$APARSEAR['NOMBRE_TARIF']</div></td-->
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Season: $APARSEAR['TEMPORADA']</td>
+      <td class="celdatextoresaltado">Create date: $APARSEAR['FECHA_ALTA']</td>
+    </tr>
+    <!--tr>
+      <td class="celdatextoresaltado">Date closed: </td>
+      <td class="celdatextoresaltado">$APARSEAR['FECHA_CIERRE']</td>
+    </tr-->
+	<tr>
+      <td colspan="6" class="celdatextoresaltado"><div align="left">
+        <hr>
+      </div></td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Add/Modify service</td>
+      <td colspan="4" class="celdatextoresaltado"></td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Service:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_ITEM'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Currency:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['MONEDA']</td>
+    </tr>
+	<tr >
+      <td class="celdatextoresaltado">$APARSEAR['BOTON'] $APARSEAR['BOTON_XLS']</td>
+    </tr>
+	<tr>
+      <td colspan="6" class="celdatextoresaltado"><div align="left">
+        <hr>
+      </div></td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="6" height="50"><div align="center">$APARSEAR['TABLA_SERVICIOS']</td>
+    </tr>
+	
+    
+  </table>
+</form>

@@ -1,0 +1,59 @@
+$APARSEAR['SCRIPT_PRESTADORES']
+<form name="itemcotizacion" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="5"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Nro. Cotización:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_OPERACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Puerto: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['ID_PUERTO']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Item: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['ID_ITEM']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Proveedor: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['PRESTADOR']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Precio Unitario: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['PRECIO_UNITARIO']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Unidades: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['CANT'] $APARSEAR['DESC_UNIDAD']</td>
+    </tr>
+   <!--  <tr>
+      <td class="celdatextoresaltado">Precio Total Bruto: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['TOTAL_BRUTO']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Descuento Visible: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['DESCUENTO_VISIBLE'] % -> $APARSEAR['TOTAL_DTO_VISIBLE']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Descuento Invisible: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['DESCUENTO_INVISIBLE'] % -> $APARSEAR['TOTAL_DTO_INVISIBLE']</td>
+    </tr> -->
+    <tr>
+      <td class="celdatextoresaltado">Precio Total Neto: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['TOTAL_NETO']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Cliente:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_CLIENTE']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Observaciones: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['OBSERVACIONES']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="5" class="celdatextoresaltado">$APARSEAR['BOTON']</td>
+    </tr>
+  </table>
+</form>

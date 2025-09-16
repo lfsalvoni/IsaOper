@@ -1,0 +1,106 @@
+<link rel="stylesheet" href="/share/scripts/jquery-ui.structure.css">
+<link rel="stylesheet" href="/share/scripts/jquery-ui.theme.css">
+<script src="/share/scripts/jquery.js"></script>
+<script src="/share/scripts/jquery-ui.js"></script>
+<form name="abm_buques" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table width="100%" border="0" cellpadding="5">
+    <tr>
+      <td colspan="2"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td colspan="2"><div align="center"><span class="mensajeerror">$APARSEAR['TXT_BOTONERA']</span></div></td>
+    </tr>
+    <tr>
+        <td width="14%" class="celdatextoresaltado">Imo<span class="celdatextoRojo1">(*)</span>:</td> 
+        <td width="86%" class="celdatextoresaltado">$APARSEAR['IMO']</td>
+      </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Nombre<span class="celdatextoRojo1">(*)</span>: </td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['NOMBRE']</td>
+    </tr>
+    <tr>
+        <td width="14%" class="celdatextoresaltado">Eslora ( mts. )<span class="celdatextoRojo1">(*)</span>: </td>
+        <td width="86%" class="celdatextoresaltado">$APARSEAR['ESLORA']</td>
+      </tr>
+      <tr>
+        <td width="14%" class="celdatextoresaltado">Manga ( mts. )<span class="celdatextoRojo1">(*)</span>: </td>
+        <td width="86%" class="celdatextoresaltado">$APARSEAR['MANGA']</td>
+      </tr>
+      <tr>
+        <td width="14%" class="celdatextoresaltado">Puntal ( mts. )<span class="celdatextoRojo1">(*)</span>:</td>
+        <td width="86%" class="celdatextoresaltado">$APARSEAR['PUNTAL']</td>
+      </tr>
+      <tr>
+        <td width="14%" class="celdatextoresaltado">Calado Maximo<span class="celdatextoRojo1">(*)</span>:</td>
+        <td width="86%" class="celdatextoresaltado">$APARSEAR['MEDIDA'] $APARSEAR['CALADO']</td>
+      </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Tonel de Registro Neto<span class="celdatextoRojo1">(*)</span>:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['TONEL']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Tonel de Registro Bruto<span class="celdatextoRojo1">(*)</span>:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['TONEL_BRUTO']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Bandera<span class="celdatextoRojo1">(*)</span>:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['BANDERA']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Tipo de Buque<span class="celdatextoRojo1">(*)</span>:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['TIPO_BUQUE']</td>
+    </tr>
+    <tr>
+        <td width="14%" class="celdatextoresaltado">DWT<span class="celdatextoRojo1">(*)</span>:</td>
+        <td width="86%" class="celdatextoresaltado">$APARSEAR['DWT']</td>
+      </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Cargo Holds<span class="celdatextoRojo1">$APARSEAR['ASTERISCO_GRP_USU']</span>:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['CARGO_HOLDS']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Call Sign<span class="celdatextoRojo1">$APARSEAR['ASTERISCO_GRP_USU']</span>:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['CALL_SIGN']</td>
+    </tr>
+	<tr>
+      <td width="14%" class="celdatextoresaltado">Estado<span class="celdatextoRojo1">(*)</span>:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['ID_ESTADO']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+  </table>
+</form>
+<script language="JavaScript">
+var content;
+var buque_input;
+
+$( "#nombre" ).unbind('blur').blur(function() {
+	
+	buque_input = $( "#nombre" ).val();
+	
+	if (buque_input){
+		
+		$.extend({ alert: function (message, title) {
+				$("<div></div>").dialog( {
+					buttons: { "Ok": function () { $(this).dialog("close"); } },
+					close: function (event, ui) { $(this).remove(); },
+					resizable: true,
+					title: title,
+					position: { my: "top", at: "top", of: window },
+					modal: true
+				}).html(message);
+			}
+		});
+		
+		$.get("ope_buques.cgi?action=check_nombre_buque&nombre_input="+buque_input, function (data) {
+			var html = $(data);
+			content = $('#cuerpo', html).html();
+			if (content){
+				$.alert(content, 'Posible buque duplicado')
+			}
+		})
+	}
+});	
+	
+
+</script>

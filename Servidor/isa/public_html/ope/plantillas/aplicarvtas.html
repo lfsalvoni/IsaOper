@@ -1,0 +1,49 @@
+<SCRIPT language="JavaScript" type="text/javascript"><!--
+function inhabilito_operacion()
+{
+  if (document.aplicacion.descarte.checked == true)
+  	{
+  	 document.aplicacion.id_operacion.disabled=true;
+	}
+  else
+  	{
+  	 document.aplicacion.id_operacion.disabled=false;
+	}
+}
+//-->
+</script>
+<form name="aplicacion" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="5"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Sucursal:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Recibo:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['COMPROBANTES'] </td>
+    </tr>
+    <tr>
+      <td colspan="5" class="celdatextoresaltado"><hr></hr></td>
+    </tr>
+    <tr>
+    <tr>
+      <td class="celdatextoresaltado">Aplicar a Operaci&oacute;n:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['OPERACIONES']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Im&aacute;gen:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_IMAGEN']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Descartar este comprobante:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['DESCARTE']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="5" class="celdatextoresaltado">$APARSEAR['BOTON']</td>
+    </tr>
+  </table>
+$APARSEAR['SCRIPT_COMBOS']
+</form>

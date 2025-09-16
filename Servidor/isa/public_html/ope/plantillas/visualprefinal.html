@@ -1,0 +1,66 @@
+<form name="visualprefinal" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table width="100%" border="0" cellpadding="5">
+    <tr>
+      <td colspan="4"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Preliquidaci&oacute;n</td>
+      <td class="celdatextoresaltado">$APARSEAR['ID_PRELIQUIDACION']</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Fecha Preliquidaci&oacute;n:</td>
+      <td class="celdatextoresaltado">$APARSEAR['FECHA_PRELIQUIDACION']</td>
+      <td class="celdatextoresaltado">Cotizaci&oacute;n:</td>
+      <td class="celdatextoresaltado">$APARSEAR['COTIZACION']</td>
+    </tr>
+    <tr>
+      <td width="135" class="celdatextoresaltado">Cliente:</td>
+      <td width="419" class="celdatextoresaltado">$APARSEAR['CLIENTE']</td>
+      <td width="67" class="celdatextoresaltado">Buque:</td>
+      <td width="574" class="celdatextoresaltado"><div align="left">$APARSEAR['BUQUE']</div></td>
+    </tr>
+	<tr>
+      <td width="135" class="celdatextoresaltado">Puerto:</td>
+      <td width="419" class="celdatextoresaltado">$APARSEAR['PUERTO']</td>
+      <td width="67" class="celdatextoresaltado">Fechas:</td>
+      <td width="574" class="celdatextoresaltado"><div align="left">$APARSEAR['FECHAS']</div></td>
+    </tr>
+	<tr>
+	  <td width="135" class="celdatextoresaltado">$APARSEAR['TIT_DEPTO']</td>
+      <td width="419" class="celdatextoresaltado">$APARSEAR['NOMBRE_DEPTO']</td>																		
+      <td width="135" class="celdatextoresaltado">Texto Adicional Cliente:</td>
+      <td width="419" class="celdatextoresaltado">$APARSEAR['COMMENT_CLIENTE']</td>
+    </tr>
+    <tr>
+      <td height="29" colspan="4" class="celdatextoresaltado"><hr></td>
+    </tr>
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"><div align="center"></div>          </td>
+    </tr>
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"><div align="center">$APARSEAR['TABLA_ITEMS']</div>      </td>
+    </tr>
+    <tr>
+      <td colspan="3" class="celdatextoresaltado"><div align="center">$APARSEAR['COMBO_ITEMS']</div>
+          <p>&nbsp;</p></td>
+      <td class="celdatextoresaltado"><p>$APARSEAR['BOTON_SUBIR']</p>
+          <p>$APARSEAR['BOTON_BAJAR']</p>
+          <p>$APARSEAR['BOTON_TOP']</p>
+          <p>$APARSEAR['BOTON_BOTTOM']</p></td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="4" height="50"><div align="center"><span class="celdatextoresaltado">$APARSEAR['BOTON']</span></div></td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="4" height="50"><div align="center"></div></td>
+    </tr>
+  </table>
+</form>
+<script>
+document.getElementById('boton').addEventListener('click', function() {
+    this.disabled = true;
+    this.form.submit(); // Asegura que el formulario se envíe después de deshabilitar el botón
+});
+</script>

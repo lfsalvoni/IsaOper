@@ -1,0 +1,33 @@
+<style type="text/css">
+<!--
+.Estilo1 {color: #FF0000}
+-->
+</style>
+<form name="lispagos_op" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="3">
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"><span class="mensajeerror Estilo1">$APARSEAR['TXT_ERRORES']</span></td>
+    </tr>
+    <tr>
+		<td  class="celdatextoresaltado">Comprobante: </td>
+		<td class="celdatextoresaltado"> $APARSEAR['COMPROBANTE']  -  $APARSEAR['IMG_OP'] </td>
+		<td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+	<tr>
+		<td colspan="2" class="celdatextoresaltado">Proveedor:</td>
+		<td colspan="2" width="324" class="celdatextoresaltado">$APARSEAR['PROVEEDOR']</td>
+    </tr>
+	<tr>
+		<td colspan="4" class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"> <div align="center">
+           $APARSEAR['TABLA']
+        </div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+	  <td colspan="2" class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+  </table>
+</form>

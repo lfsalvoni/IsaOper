@@ -1,0 +1,175 @@
+.titulopantalla {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+}
+.celdatituloizquierda{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: center;
+	vertical-align: middle;
+	background-color: #162C32;
+	width: 100%;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 1px;	
+	color: #FFFFFF;	
+}
+.celdatitulocodhelp{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #006E9A;
+	width: 10%;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 1px;	
+	color: #FFFFFF;	
+}
+.celdatitulodeschelp{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #006E9A;
+	width: 10%;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 1px;	
+	color: #FFFFFF;	
+}
+.celdatextocodhelp{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	width: 10%;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextodeschelp{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	width: 90%;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.separador{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #006E9A;
+	width: 100%;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 1px;	
+	color: #FFFFFF;	
+}
+.textobarramenu {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: italic;
+	color: #FFFFFF;
+	height=20px;
+}
+.textohistoricos {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	color: #FFFFFF;
+	list-style-position: outside;
+	list-style-type: square;
+}
+.textohistoricos:hover {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	color: #00FF00;
+}
+.textochiconegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	color: #000000;
+}
+.textonormalnegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #000000;
+}
+.textonormalnegrobold {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	color: #000000;
+}
+.mensajeerror {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	color: #CC0000;
+}
+.asterisco{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	color: #FF0000;
+}
+.titulonormalnegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	font-style: normal;
+	color: #000000;
+}
+.campodetextoform{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #000000;
+	border: thin solid #000000;
+	filter: Shadow(Color=#CCCCCC);
+	border-color: #000000;
+}
+.optionbuttonform{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #000000;
+	border: none;
+}
+.botonform{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	height: 25px;
+	font-style: normal;
+	color: #000000;
+	border: thin outset #000000;
+	cursor: hand;
+}

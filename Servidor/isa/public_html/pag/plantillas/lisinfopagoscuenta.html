@@ -1,0 +1,51 @@
+<form name="pag_comprobantes" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Sucursal:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Operacion:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_OPERACION'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Proveedor:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['PROVEEDOR']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Moneda: </td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['MONEDA']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Cotizaci&oacute;n: </td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['COTIZACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Importe:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['IMPORTE']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td colspan="4" class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+    </tr>
+  </table>
+  
+</form>
+$APARSEAR['SCRIPT_COMBOS']
+
+<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+<script>
+  $(document).ready(function() {
+      // Inicializar select2 para ambos combos
+      $('#id_operacion, #proveedor').select2();
+  });
+</script>

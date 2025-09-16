@@ -1,0 +1,132 @@
+<!--
+<!--  Genera Area de Texto HTML
+<!--
+
+_editor_url = "/share/scripts/htmlarea/";                     // URL to htmlarea files
+var win_ie_ver = parseFloat(navigator.appVersion.split("MSIE")[1]);
+if (navigator.userAgent.indexOf('Mac')        >= 0) { win_ie_ver = 0; }
+if (navigator.userAgent.indexOf('Windows CE') >= 0) { win_ie_ver = 0; }
+if (navigator.userAgent.indexOf('Opera')      >= 0) { win_ie_ver = 0; }
+if (win_ie_ver >= 5.5) {
+  document.write('<scr' + 'ipt src="' +_editor_url+ 'editor.js"');
+  document.write(' language="Javascript1.2"></scr' + 'ipt>');  
+} else { document.write('<scr'+'ipt>function editor_generate() { return false; }</scr'+'ipt>'); }
+
+
+<!--
+<!--  Calendario PopUP
+<!--
+var controlfecha = '';
+var today = new Date();
+var day   = today.getDate();
+var month = today.getMonth();
+var year  = y2k(today.getYear());
+
+function y2k(number)    { return (number < 1000) ? number + 1900 : number; }
+
+function padout(number) { return (number < 10) ? '0' + number : number; }
+
+function restart() {
+    document.all[controlfecha].value = '' + padout(day) + '/' + padout(month - 0 + 1) + '/' + year ;
+    mywindow.close();
+}
+
+function abropopupfecha(controlaux) {
+    controlfecha=controlaux;
+
+    mywindow=open('/share/html/almanaquepopup.html','almanaque','resizable=no,width=350,height=270');
+    mywindow.location.href = '/share/scripts/almanaquepopup.html';
+    if (mywindow.opener == null) mywindow.opener = self;
+}
+
+
+<!--
+<!--  Abre Nueva Ventana
+<!--
+
+function abroventana(codigo,alto,ancho,scroll) {
+
+  if (scroll)
+  	{features="location=no,toolbar=no,menubar=no,scrollbars=yes,resizable=no";}
+  else
+  	{features="location=no,toolbar=no,menubar=no,scrollbars=no,resizable=no";}
+
+  w=ancho;
+  h=alto;
+  	
+  if(screen.width)
+   {
+    var winl = (screen.width-w)/2;
+    var wint = (screen.height-h)/2;
+   }
+  else
+   {
+    winl = 0;
+    wint =0;
+   }
+  if (winl < 0) winl = 0;
+  if (wint < 0) wint = 0;
+  var settings = 'height=' + h + ',';
+  settings += 'width=' + w + ',';
+  settings += 'top=' + wint + ',';
+  settings += 'left=' + winl + ',';
+  settings += features;
+
+  page=codigo;
+  win = window.open(page,"_grafico",settings);
+  win.window.focus();
+}
+
+
+function eliminaentidad(entidad, valor,url) { //v3.0
+  confirmo=confirm("¿Desea ELIMINAR de "+entidad+": "+valor+" ?");
+  if (confirmo)
+   {
+     location.href = url;  
+   }
+}
+
+function cerrarentidad(entidad, valor,url) { //v3.0
+  confirmo=confirm("¿Desea Cerrar  "+entidad+": "+valor+" ?");
+  if (confirmo)
+   {
+     location.href = url;  
+   }
+}
+
+<!--
+<!--  HelpPopUp PopUp
+<!--
+var control_cod_help_global = '';
+var control_desc_help_global = '';
+var cod_help_global = '';
+var desc_help_global = '';
+
+function restarthelp() {
+    document.all[control_cod_help_global].value = cod_help_global;
+    document.all[control_desc_help_global].innerHTML = desc_help_global;
+
+    mywindow.close();
+}
+
+function AbroPopupHelpEntidad(entidad,controlcod,controldesc) {
+    control_cod_help_global=controlcod;
+    control_desc_help_global=controldesc;
+
+    linkhelp='/cgi-bin/seg/seg_abmgen.cgi?entidad=' + entidad + '&tipo=popup';
+    mywindow=open(linkhelp,'helpwindow','location=no,toolbar=no,menubar=no,scrollbars=yes,resizable=no,width=650,height=500');
+    mywindow.location.href = linkhelp;
+
+    if (mywindow.opener == null) mywindow.opener = self;
+    mywindow.window.focus();
+}
+
+function SeleccionoDelHelp(codigo, desc) 
+{
+    opener.cod_help_global = codigo + '';
+    opener.desc_help_global = desc + '';
+    opener.restarthelp();
+    self.close;
+
+}
+//-->

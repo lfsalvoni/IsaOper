@@ -1,0 +1,57 @@
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css"/>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+<script type="text/javascript" src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+    
+<form name="alta_cod_clasif" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="2">
+    <tr>
+      <td class="celdatextoresaltado">$APARSEAR['TIT_COD_CLASIF'] </td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['COD_CLASIF'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">$APARSEAR['TIT_BUQUE'] </td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['BUQUE'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Grupo</td>
+      <td colspan="8" class="celdatextoresaltado">$APARSEAR['GRUPO'] </td>
+    </tr>
+	<br><br><br>
+    <tr valign="bottom">
+		<td></td>	
+		<td colspan="2" class="celdatextoresaltado">$APARSEAR['BOTON']</td>
+    </tr>        
+  </table>
+</form>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+<script>
+	$(document).ready(function() {
+		$('#grupo').select2();
+		
+	});
+	
+	window.onpageshow = function() { 
+		$('#grupo').select2();
+	};
+</script>
+<script type="text/javascript">
+function validateForm() {
+    var selectElement = document.getElementById('grupo'); 
+    if (selectElement.value === '') {
+        alert('Debe seleccionar el grupo');
+        return false; 
+    }
+    return true; 
+}
+
+
+document.forms['alta_cod_clasif'].onsubmit = function() {
+    return validateForm();
+};
+</script>
+
+

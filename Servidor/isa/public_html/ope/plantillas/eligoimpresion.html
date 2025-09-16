@@ -1,0 +1,26 @@
+<form name="ope_eligoimpresion" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table width="100%" border="0" >
+    <tr>
+      <td ><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td  width="10%" class="celdatextoresaltado">Proforma Cliente:</td>
+      <td  width="10%" align="left" ><input type="checkbox" name="cb_cliente" id="cb_cliente" /></td>
+	  <td  width="10%" class="celdatextoresaltado">Incluir Encabezado:</td>
+      <td  width="10%" align="left" ><input type="checkbox" name="cb_encabezado" id="cb_encabezado" /></td>
+	  <td  class="celdatextoresaltado">Tipo de Proforma: $APARSEAR['CB_TIPO']</td>
+	  <td  class="celdatextoresaltado">Inf. Bancaria:</td>
+	  <td  width="20%" align="left" class="celdatextoresaltado">$APARSEAR['CB_BANCOS']</td>
+    </tr>
+	<tr>
+      <td colspan="9" ><hr></td>
+    </tr>
+    <tr>
+      <td  width="15%" class="celdatextoresaltado">Proforma Costos:</td>
+      <td  colspan="5" width="85%" class="celdatextoresaltado"><input type="checkbox" name="cb_costos" id="cb_costos" /></td>
+    </tr>
+    <tr valign="bottom">
+      <td  colspan="7" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+    </tr>
+  </table>
+</form>

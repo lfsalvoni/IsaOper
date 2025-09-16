@@ -1,0 +1,46 @@
+<style type="text/css">
+<!--
+.Estilo1 {color: #FF0000}
+-->
+</style>
+<form name="generarop" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"><span class="mensajeerror Estilo1">$APARSEAR['TXT_ERRORES']</span></td>
+    </tr>
+    <tr>
+      <td width="97" class="celdatextoresaltado"><div align="left">Fecha O/P: </div></td>
+      <td width="261" class="celdatextoresaltado">$APARSEAR['FECHA_OP']</td>
+      <td width="112" class="celdatextoresaltado">Cotizaci&oacute;n:</td>
+      <td width="207" class="celdatextoresaltado">$APARSEAR['COTIZACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Proveedor:</td>
+      <td class="celdatextoresaltado">$APARSEAR['PROVEE']</td>
+      <td class="celdatextoresaltado">Moneda:</td>
+      <td class="celdatextoresaltado">$APARSEAR['MONEDA']</td>
+    </tr>
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"><div align="center">$APARSEAR['RETENCIONES']</div></td>
+    </tr>
+	<tr>
+	  <td  colspan="2" class="celdatextoresaltado">&nbsp;</td>
+      <td  class="celdatextoresaltado"><div align="left">$APARSEAR['TIT_DC']</div></td>
+      <td   class="celdatextoresaltado">$APARSEAR['DESC_COMERCIAL']</td>
+     
+    </tr>
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"><div align="center">$APARSEAR['COMPROBANTES_ELEGIDOS']</div></td>
+    </tr>
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"> <div align="center">
+        </div>        
+        <div align="center">$APARSEAR['TOTAL_A_PAGAR']</div></td>
+    </tr>
+    <tr>
+      <td colspan="2" class="celdatextoresaltado"><div align="center"></div></td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td class="celdatextoresaltado"><div align="right">$APARSEAR['BOTON']</div></td>
+    </tr>
+  </table>
+</form>

@@ -1,0 +1,20 @@
+<link rel="stylesheet" href="/share/scripts/jquery-ui.structure.css">
+  <link rel="stylesheet" href="/share/scripts/jquery-ui.theme.css">
+   <script src="/share/scripts/jquery.js"></script>
+  <script src="/share/scripts/jquery-ui.js"></script>
+
+<form target="_blank" name="compKrikos" method="post" action="$APARSEAR['ACTION_FORM']">
+  <table width="100%" border="0" cellpadding="5">
+		<p>$APARSEAR['TXT_ERRORES']</p>
+	</tr>
+	<hr><p style="font-family: Verdana, Arial, Helvetica, sans-serif;"><b>Comprobantes err&oacute;neos</p></b><hr><BR>
+	$APARSEAR['GRILLA_ERR']
+	<br>
+	$APARSEAR['BOTON']
+   </table>
+</form>
+<script>
+$("#checkAll").click(function(){
+    $('input:checkbox').not(this).prop('checked', this.checked);
+});
+</script>

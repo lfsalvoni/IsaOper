@@ -1,0 +1,738 @@
+.titulopantalla {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+}
+.celdatitulonumero{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #000000;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 3px;	
+	color: #FFFFFF;	
+}
+.celdatitulotexto{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #000000;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 3px;	
+	color: #FFFFFF;	
+}
+.celdatexto{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdanumero{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextochico{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdanumerochico{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextogris{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #DDDDDD;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdanumerogris{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #DDDDDD;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextorojo{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FF0000;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdanumerorojo{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #FF0000;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdanumeroverde{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #00FF00;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextoverde{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #00FF00;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdanumeroamarillo{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #FFFF00;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextoamarillo{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFF00;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextoresaltado{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdanumeroresaltado{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextoresaltadochico{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdanumeroresaltadochico{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	text-align: right;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.imgbotoneraacciones{
+	text-align: right;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	height: 25px;
+	border: 0;
+	padding: 1px;	
+}
+.celdatituloizquierda{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: center;
+	vertical-align: middle;
+	background-color: #000000;
+	width: 100%;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 1px;	
+	color: #FFFFFF;	
+}
+.celdatitulocodhelp{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #000000;
+	width: 10%;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 1px;	
+	color: #FFFFFF;	
+}
+.celdatitulodeschelp{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #000000;
+	width: 10%;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 1px;	
+	color: #FFFFFF;	
+}
+.celdatextocodhelp{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	width: 10%;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.celdatextodeschelp{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	width: 90%;
+	height: 16px;
+	line-height: 16px;
+	margin: 1px;
+	padding: 1px;	
+	color: #000000;	
+}
+.separador{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: middle;
+	background-color: #000000;
+	width: 100%;
+	height: 20px;
+	line-height: 20px;
+	margin: 1px;
+	padding: 1px;	
+	color: #FFFFFF;	
+}
+.textobarramenu {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: italic;
+	color: #FFFFFF;
+	height=20px;
+}
+.textohistoricos {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	color: #FFFFFF;
+	list-style-position: outside;
+	list-style-type: square;
+}
+.textohistoricos:hover {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	color: #FF6600;
+}
+.textochiconegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	color: #000000;
+}
+.textonormalnegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #000000;
+}
+.textonormalnegrobold {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	color: #000000;
+}
+.mensajeerror {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	color: #CC0000;
+}
+.asterisco{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	color: #FF0000;
+}
+.titulonormalnegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	font-style: normal;
+	color: #000000;
+}
+.campodetextoform{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #000000;
+	border: thin solid #000000;
+	filter: Shadow(Color=#CCCCCC);
+	border-color: #000000;
+}
+.optionbuttonform{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #000000;
+	border: none;
+}
+.botonform{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	height: 25px;
+	font-style: normal;
+	color: #000000;
+	border: thin outset #000000;
+	cursor: hand;
+}
+
+/* CSS PARA LAS SOLAPAS */
+
+#capasolapas
+	{
+		width: 100%px;
+		padding: 1px;
+		border: 0px solid #ccc;
+		background: #fff;
+	}
+
+#barrasolapas
+	{
+		height: 20px;
+		margin: 0;
+		padding-left: 10px;
+		background: url(/std/grafs/solapas/basesolapas.gif) repeat-x bottom;
+	}
+
+#barrasolapas li
+	{
+		margin: 0; 
+		padding: 0;
+  		display: inline;
+  		list-style-type: none;
+  	}
+	
+#barrasolapas a:link, #barrasolapas a:visited
+	{
+		float: left;
+		background: #f3f3f3;
+		font-size: 10px;
+		line-height: 14px;
+		font-weight: bold;
+		padding: 2px 10px 2px 10px;
+		margin-right: 4px;
+		border: 1px solid #ccc;
+		text-decoration: none;
+		color: #666;
+	}
+
+#barrasolapas a:link.active, #barrasolapas a:visited.active
+	{
+		border-bottom: 1px solid #fff;
+		background: #fff;
+		color: #000;
+	}
+
+#barrasolapas a:hover
+	{
+		background: #fff;
+	}
+/* FIN CSS SOLAPAS */
+	
+
+/* Legacy de Intranet Anterior */
+.tituloblanco{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+.textonormalblancodestacado{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+.textonormalblanco{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12;
+	font-weight: normal;
+	color: #FFFFFF;
+}
+.textochicoblanco{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10;
+	font-weight: normal;
+	color: #FFFFFF;
+}
+.textoextrachicoblanco{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 9;
+	font-weight: normal;
+	color: #FFFFFF;
+}
+.titulorojo{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16;
+	font-weight: bold;
+	color: #FF0000;
+}
+.textonormalrojodestacado{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12;
+	font-weight: bold;
+	color: #FF0000;
+}
+.textonormalrojo{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12;
+	font-weight: normal;
+	color: #FF0000;
+}
+.textochicorojo{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10;
+	font-weight: normal;
+	color: #FF0000;
+}
+.textoextrachicorojo{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 9;
+	font-weight: normal;
+	color: #FF0000;
+}
+.titulonegro{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16;
+	font-weight: bold;
+	color: #000000;
+}
+.textonormalnegrodestacado{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12;
+	font-weight: bold;
+	color: #000000;
+}
+.textonormalnegro{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12;
+	font-weight: normal;
+	color: #000000;
+}
+.textochiconegro{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10;
+	font-weight: normal;
+	color: #000000;
+}
+.textoextrachiconegro{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 9;
+	font-weight: normal;
+	color: #000000;
+}
+.textomensajeerrornormal{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #FF0000;
+}
+.linktitulonegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: normal;
+	text-decoration: none;
+	color: #000000;
+}
+.linktitulonegro:hover {
+	text-decoration: underline;
+	color: #CC0033
+}
+.linknormalnegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-decoration: none;
+	color: #000000;
+}
+.linknormalnegro:hover {
+	text-decoration: underline;
+	color: #CC0033
+}
+.linkchiconegro {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	text-decoration: none;
+	color: #000000;
+}
+.linkchiconegro:hover {
+	text-decoration: underline;
+	color: #CC0033
+}
+
+
+
+
+
+.textodescriptivozonapcipal {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	color: #606060;
+}
+.tituloazulmenuderecha {
+	color: #FFFFFF;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	font-weight: bold;
+}
+.menusuperiorhorizontal {	color: #CC0033;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+}
+.textoempresa {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	color: #000000;
+	font-weight: normal;
+}
+.lineaentrecontactenosymapa {
+	color: #000000;
+	font-size: small;
+}
+.contactenosymapadesitio {
+	color: #616161;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: x-small;
+
+}
+.Estilo12 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+.telefonoymail {font-family: Arial, Helvetica, sans-serif; font-size: small; color: #FFFFFF; }
+.Estilo18 {font-size: xx-small}
+.Estilo20 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	font-weight: normal;
+	color: #000000;
+}
+.titulonegrotextopcipal {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	font-weight: normal;
+	color: #FFFFFF;
+}
+.textoazulmenupcipal {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	font-weight: bold;
+	color: #04456C;
+}
+.vinietaazulcuadrada {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: medium;
+	color: #04456C;
+}
+.promo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: medium;
+	font-style: normal;
+	font-weight: bold;
+	color: #000000;
+}
+.tachado {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	text-decoration: line-through;
+}
+.promorojo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: large;
+	font-weight: bold;
+	color: #FF0000;
+}
+.linkazulado {
+	TEXT-DECORATION: none;
+	font-size: small;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+.linkazulado:hover {
+	TEXT-DECORATION: underline;
+	font-size: small;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+.linkgris {
+	TEXT-DECORATION: none;
+	font-size: small;
+	color: #FFFFFF;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: normal;
+}
+.linkgris:hover {
+	TEXT-DECORATION: underline;
+	font-size: small;
+	color: #FFFFFF;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: normal;
+}
+.linknegro {
+	TEXT-DECORATION: none; 
+	color: #000000 
+}
+.linknegro:hover {
+	TEXT-DECORATION: underline; 
+	color: #000000 
+}
+.linkrojo {
+	TEXT-DECORATION: none;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small; 
+	color: #CC0033 
+}
+.linkrojo:hover {
+	TEXT-DECORATION: underline; 
+	color: #CC0033
+}
+.menuizaz {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: medium;
+	font-weight: bold;
+	color: #0C7A8D;
+}

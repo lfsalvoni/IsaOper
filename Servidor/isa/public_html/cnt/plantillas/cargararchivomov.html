@@ -1,0 +1,42 @@
+<form name="cargararchivomov" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']" ENCTYPE="multipart/form-data">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="2"><div id="errores" class="mensajeerror">
+        <p>$APARSEAR['TXT_ERRORES']</p>
+        </div></td>
+    </tr>
+    <tr>
+      <td ><div align="left">Tipo archivo: </div></td>
+      <td ><div align="left">$APARSEAR['ARCHIVO_TERMINAL']</div></td>
+    </tr>
+    <tr>
+      <td ><div align="left">Fecha:</div></td>
+      <td ><div align="left">$APARSEAR['FECHA']</div></td>
+    </tr>
+    <tr>
+      <td ><div align="left">Viaje:</div></td>
+      <td ><div align="left">$APARSEAR['ID_VIAJE']</div></td>
+    </tr>
+    <tr>
+      <td ><div align="left">Desea cargar mov. de dep&oacute;sito?</div></td>
+      <td ><div align="left">
+        <input name="chk_movdep" type="checkbox" id="chk_movdep" value="Y">
+      </div></td>
+    </tr>
+    <tr>
+      <td ><div align="left">Dep&oacute;sito destino: </div></td>
+      <td ><div align="left">$APARSEAR['ID_DEPOT']</div></td>
+    </tr>
+    <tr>
+      <td colspan="2"><div align="left">
+        <input type="file" name="archmov"/>
+      </div></td>
+    </tr>
+    <tr>
+      <td colspan="2">&nbsp;</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+    </tr>
+  </table>
+</form>

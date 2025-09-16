@@ -1,0 +1,84 @@
+<form name="cotizacion" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table width="100%" border="0" cellpadding="5">
+    <tr>
+      <td colspan="6"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['BOTONERA_OPERACION']</td>
+    </tr>
+    <tr>
+      <td width="18%" class="celdatextoresaltado">Nro. Operación:</td>
+      <td width="23%" class="celdatextoresaltado"><div align="left">$APARSEAR['NRO_EXT_OPERACION']</div></td>
+      <td colspan="2" class="celdatextoresaltado">Nro. Quotation:</td>
+      <td colspan="2" class="celdatextoresaltado"><div align="left">$APARSEAR['ID_OPERACION']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Client:</td>
+      <td class="celdatextoresaltado"><div align="left">$APARSEAR['CLIENTE']</div></td>
+      <td colspan="2" class="celdatextoresaltado">Vessel:</td>
+      <td colspan="2" class="celdatextoresaltado"><div align="left">$APARSEAR['BUQUE']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Status:</td>
+      <td class="celdatextoresaltado">$APARSEAR['DESC_ESTADO_ACTUAL']</td>
+      <td colspan="2" class="celdatextoresaltado">Operator:</td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['ID_USUARIO_OPE']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Comments:</td>
+      <td class="celdatextoresaltado">$APARSEAR['OBSERVACIONES']</td>
+      <td width="11%" class="celdatextoresaltado">Proforma Ajustada: </td>
+      <td width="13%"><span class="celdatextoresaltado ">$APARSEAR['PROF_AJUSTADO']</span></td>
+      <td width="15%" class="celdatextoresaltado">Fecha Ajuste: </td>
+      <td width="20%" class="celdatextoresaltado">$APARSEAR['FECHA_AJUSTADO']</td>
+    </tr>
+    <tr>
+      <td height="36" class="celdatextoresaltado">Pendings:</td>
+      <td class="celdatextoresaltado">$APARSEAR['PENDIENTE']</td>
+      <td colspan="2" class="celdatextoresaltado">Sucursal:</td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+    </tr>
+    <tr>
+      <td height="36" class="celdatextoresaltado">$APARSEAR['TIT_FECHA_DA']</td>
+      <td class="celdatextoresaltado"><div align="left">$APARSEAR['FECHA_DA']</div></td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['TIT_COURIER']</td>
+      <td colspan="2" class="celdatextoresaltado"><div align="left">$APARSEAR['COURIER']</div></td>
+    </tr>
+    <tr>
+      <td height="36" class="celdatextoresaltado">$APARSEAR['TIT_USUARIO_CREADOR']</td>
+      <td class="celdatextoresaltado">$APARSEAR['USUARIO_ALTA']</td>
+      <td colspan="2" class="celdatextoresaltado">Type:</td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['TIPO']</td>
+    </tr>
+	 <tr>
+      <td height="36" class="celdatextoresaltado">Service:</td>
+      <td class="celdatextoresaltado">$APARSEAR['ID_TIPO_SERV']</td>
+      <td colspan="2" class="celdatextoresaltado">COFCO:</td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['COFCO']</td>
+    </tr>
+	<tr>
+      <td height="36" class="celdatextoresaltado">$APARSEAR['LINK_COMPROBANTES_ASOC']</td>
+      <td class="celdatextoresaltado"></td>
+      <td colspan="2" class="celdatextoresaltado"></td>
+      <td colspan="2" class="celdatextoresaltado"></td>
+    </tr>
+    <tr>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['PUERTO']</td>
+    </tr>
+    <tr>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['BOTONERA_PUERTO']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="6" height="50"><div align="center">$APARSEAR['TABLA']</div></td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="6" height="50"><div align="left">$APARSEAR['ID_SUCURSAL_EXTRA'] </div></td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="6" height="29">$APARSEAR['AGREGARITEM'] </td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="6" height="50"><div align="left">$APARSEAR['AGREGARPROVEE'] $APARSEAR['SCRIPT_COMBOS'] </div></td>
+    </tr>
+  </table>
+</form>

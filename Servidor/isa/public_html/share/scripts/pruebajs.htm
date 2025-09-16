@@ -1,0 +1,220 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<title>Documento sin t&iacute;tulo</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+</head>
+
+<body>
+
+
+
+<SCRIPT language="JavaScript" type="text/javascript"><!--
+function precalculodias(param_fecha_inicio, param_hora_inicio, param_dias_disponibles, param_horas_plan, param_fecha_cierre, 
+						param_hora_cierre, param_dias_consumidos, param_dias_extras, param_horas_extras )
+{
+	//Seteo algunas variables
+		var una_hora=1000*60*60  //milisegundos necesarios para cubrir una hora
+		var un_dia=una_hora*24   //horas necesarias para cubrir un día
+
+	// Inicializo Fecha de Cierre tomandola de los campos de texto del Form
+		// Separo dia, mes y año
+		fecha_cierre_auxiliar=param_fecha_cierre; //Tomo el valor del campo de texto con la fecha de cierre
+
+	    fecha_cierre_partida = fecha_cierre_auxiliar.split("-")
+		dia_cierre=fecha_cierre_partida[0];
+		mes_cierre=fecha_cierre_partida[1] - 1; // En javascript los meses van de 0 a 11!
+		anio_cierre=fecha_cierre_partida[2];
+
+		// Separo horas y minutos
+		hora_cierre_auxiliar=param_hora_cierre; //Tomo el valor del campo de texto con la hora de cierre
+
+	    hora_cierre_partida = hora_cierre_auxiliar.split(":")
+
+		hora_cierre=hora_cierre_partida[0];
+		minutos_cierre=hora_cierre_partida[1];
+
+	//
+	// Valido lo ingresado
+	//
+		if ((dia_cierre == null) || (dia_cierre == 'undefined'))
+			{
+				alert('Debe ingresar el dia de cierre\nUtilice el formato dd-mm-aaaa');
+				return FALSE;
+			}
+
+		if ((dia_cierre < 1) || (dia_cierre > 31))
+			{
+				alert('El mes ingresado es inválido\nUtilice el formato dd-mm-aaaa');
+				return FALSE;
+			}
+
+		if ((mes_cierre == null) || (mes_cierre == 'undefined'))
+			{
+				alert('Debe ingresar el mes de cierre\nUtilice el formato dd-mm-aaaa');
+				return FALSE;
+			}
+
+		if ((mes_cierre < 0) || (mes_cierre > 11))
+			{
+				alert('El mes ingresado es inválido\nUtilice el formato dd-mm-aaaa');
+				return FALSE;
+			}
+
+		if ((anio_cierre == null) || (anio_cierre == 'undefined'))
+			{
+				alert('Debe ingresar el año de cierre\nUtilice el formato dd-mm-aaaa');
+				return FALSE;
+			}
+
+		if (anio_cierre <= 1970)
+			{
+				alert('El año ingresado es inválido\nUtilice el formato dd-mm-aaaa');
+				return FALSE;
+			}
+
+		if ((hora_cierre == null) || (hora_cierre == 'undefined'))
+			{
+				alert('Debe ingresar la hora de cierre\nUtilice el formato hh:mm');
+				return FALSE;
+			}
+
+		if ((hora_cierre < 0) || (hora_cierre > 24))
+			{
+				alert('La hora ingresada es inválida\nUtilice el formato hh:mm');
+				return FALSE;
+			}
+
+		if ((minutos_cierre == null) || (minutos_cierre == 'undefined'))
+			{
+				alert('Debe ingresar los minutos de la hora de cierre\nUtilice el formato hh:mm');
+				return FALSE;
+			}
+
+		if ((minutos_cierre < 0) || (minutos_cierre > 60))
+			{
+				alert('Los minutos ingresados son inválidos\nUtilice el formato hh:mm');
+				return FALSE;
+			}
+
+	//
+	// Creo objeto fecha de cierre
+	//
+		var obj_fecha_cierre = new Date(anio_cierre, mes_cierre, dia_cierre, hora_cierre, minutos_cierre)
+
+	//
+	// Sigo validando
+	//
+		  if(anio_cierre != obj_fecha_cierre.getFullYear())
+			  {
+					alert('La fecha ingresada es inválida\nUtilice el formato dd-mm-aaaa');
+					return FALSE;
+			  }
+	
+		  if(mes_cierre != obj_fecha_cierre.getMonth())
+			  {
+					alert('La fecha ingresada es inválida\nUtilice el formato dd-mm-aaaa');
+					return FALSE;
+			  }
+	
+		  if(dia_cierre != obj_fecha_cierre.getDate())
+			  {
+					alert('La fecha ingresada es inválida\nUtilice el formato dd-mm-aaaa');
+					return FALSE;
+			  }
+
+
+	// Inicializo Fecha de Inicio tomándola de los parámetros recibidos
+		// Separo dia, mes y año
+
+		fecha_inicio_auxiliar=param_fecha_inicio;
+	    fecha_inicio_partida = fecha_inicio_auxiliar.split("-")
+		dia_inicio=fecha_inicio_partida[0];
+		mes_inicio=fecha_inicio_partida[1] - 1;
+		anio_inicio=fecha_inicio_partida[2];
+
+		// Separo horas y minutos
+		hora_inicio_auxiliar=param_hora_inicio;
+
+	    hora_inicio_partida = hora_inicio_auxiliar.split(":")
+
+		hora_inicio=hora_inicio_partida[0];
+		minutos_inicio=hora_inicio_partida[1];
+
+		// Creo objeto fecha de inicio
+		obj_fecha_inicio = new Date(anio_inicio, mes_inicio, dia_inicio, hora_inicio, minutos_inicio)
+
+	// Calcula los días reales consumidos por diferencia de fechas y, con base en los días que quedaban
+		var diferencia_real=(obj_fecha_cierre.getTime()-obj_fecha_inicio.getTime())/(un_dia);
+
+	//
+	// Mas Validaciones
+	//
+		if (diferencia_real <= 0)
+			{
+				alert('La fecha y la hora de cierre deben ser mayores a la fecha y hora de inicio del servicio');
+				return FALSE;
+			}
+
+	//
+	// Calcula los días reales consumidos por diferencia de fechas y, con base en los días que quedaban
+ 	// determina los días consumidos y los días extras.
+	//
+	
+		var dias_diferencia=Math.ceil(diferencia_real)
+
+		if (dias_diferencia > param_dias_disponibles)
+			{
+				param_dias_consumidos=param_dias_disponibles; //Asigna el valor en el campo del form
+				param_dias_extras=dias_diferencia - param_dias_disponibles; //Asigna el valor en el campo del form
+			}
+		else
+			{
+				param_dias_consumidos=dias_diferencia; //Asigna el valor en el campo del form
+				param_dias_extras=0; //Asigna el valor en el campo del form
+			}
+
+
+	//
+	// Calcula si hay horas extras
+	//
+	
+		var horas_restantes_real=(diferencia_real - dias_diferencia + 1) * 24;
+
+		var horas_diferencia=Math.round(horas_restantes_real - param_horas_plan); // Redondeo
+
+		if (horas_diferencia > 0)
+			{param_horas_extras=horas_diferencia;}
+		else
+			{param_horas_extras.value=0;}
+
+}
+//-->
+</script>
+
+
+
+<form name="form1" method="post" action="/accion.cgi">
+  <p>Fecha:
+    <input name="fecha_cierre" type="text" id="fecha_cierre" value="15-10-2006" onblur="precalculodias('12-10-2006','12:00','2',8,'')">
+</p>
+  <p>Hora: 
+    <input name="hora_cierre" type="text" id="hora_cierre" onblur="precalculodias('12-10-2006','12:00','2',8,'')" value="12:00"> 
+  </p>
+  <p>&nbsp;</p>
+  <p>D&iacute;as Consumidos: 
+    <input name="dias_consumidos" type="text" id="dias_consumidos">
+  </p>
+  <p>D&iacute;as Extras: 
+    <input name="dias_extras" type="text" id="dias_extras">
+  </p>
+  <p>Horas Extras: 
+    <input name="horas_extras" type="text" id="horas_extras">
+  </p>
+  <p>
+    <input type="submit" name="Submit" value="Enviar">
+</p>
+</form>
+</body>
+</html>

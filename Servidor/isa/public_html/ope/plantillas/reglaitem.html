@@ -1,0 +1,73 @@
+<link rel="stylesheet" href="/share/scripts/jquery-ui.structure.css">
+<link rel="stylesheet" href="/share/scripts/jquery-ui.theme.css">
+<script src="/share/scripts/jquery.js"></script>
+<script src="/share/scripts/jquery-ui.js"></script>
+<form name="reglaitem" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="5"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Acuerdo:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_REGLA']</td>
+    </tr>
+     <tr>
+      <td class="celdatextoresaltado">Item: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['ITEM'] $APARSEAR['ID_ITEM']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Servicio: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['TIPO_SERV']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Cálculo: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['FORMULA_CALCULO']</td>
+    </tr>
+  </table>
+  <br>
+	<div id="grilla_puertos">$APARSEAR['TABLA_PUERTOS']</div>
+  <br>
+	$APARSEAR['BOTON']
+</form>
+<script language="JavaScript">
+	var content;
+	var buque_input;
+	
+	$.urlParam = function(name){
+		var results = new RegExp('[\?&]' + name + '=([^&#]*)').exec(window.location.href);
+		return results[1] || 0;
+	}
+	
+	function reloadGrillaPuertos(mantainDropdown) {
+        var id_item = $("#id_item").val();
+        var tipo_serv = $("#tipo_serv").val();
+        var formula_calculo = $("#formula_calculo").val();
+
+        if (!id_item || !tipo_serv || !formula_calculo) {
+            return;
+        }
+
+        if (mantainDropdown) {
+            tipo_serv = $("#tipo_serv").val();
+            formula_calculo = $("#formula_calculo").val();
+        }
+
+        $("#grilla_puertos").html("<img src='/std/grafs/botones/loading.gif' alt='loading...' />");
+
+        $('#grilla_puertos').load(
+            "ope_ac_reglas.cgi?action=actualizarGrillaPuertos" +
+            "&id_item=" + id_item +
+            "&tipo_serv=" + tipo_serv +
+            "&formula_calculo=" + formula_calculo +
+            "&id_sucursal=" + $.urlParam('id_sucursal') +
+            "&id_regla=" + $.urlParam('id_regla') +
+            " #grilla",
+            function(response, status, http) {
+                $('[id=tipo_serv]').val($(response).find('#tipo_serv_grilla').val());
+                $('[id=formula_calculo]').val($(response).find('#formula_calculo_grilla').val());
+            }
+        );
+    }
+
+	
+</script>		 

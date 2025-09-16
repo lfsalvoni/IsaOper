@@ -1,0 +1,87 @@
+<form name="lis_operaciones" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+      <tr>
+      <td class="celdatextoresaltado">Sucursal:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Nro. Cotizaci&oacute;n:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_OPERACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Nro. Operaci&oacute;n:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['NRO_EXT_OPERACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Cliente:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['CLIENTE'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Buque: </td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['BUQUE']</td>
+    </tr>
+	 <tr>
+      <td class="celdatextoresaltado">Puerto: </td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['PUERTO']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Estado:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ESTADOS']</td>
+    </tr>
+	$APARSEAR['COFCO']
+	 <tr>
+      <td class="celdatextoresaltado">Tipo:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['TIPOLISTADO']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Salida:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['SALIDA']</td>
+    </tr>
+	 <tr>
+      <td class="celdatextoresaltado">Ultimos 2 anios:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ULTIMAS']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['BOTON']</td>
+    </tr>
+  </table>
+  $APARSEAR['SCRIPT_COMBOS']
+</form>
+<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script>
+	$(document).ready(function() {
+		$('#buque').select2();
+
+	});
+	
+	window.onpageshow = function() { 
+		$('#buque').select2();
+
+	};
+	
+	$(document).ready(function() {
+		$('#cliente').select2();
+
+	});
+	
+	window.onpageshow = function() { 
+		$('#cliente').select2();
+
+	};
+	
+	$(document).ready(function() {
+		$('#puerto').select2();
+
+	});
+	
+	window.onpageshow = function() { 
+		$('#puerto').select2();
+
+	};
+	
+</script>																   

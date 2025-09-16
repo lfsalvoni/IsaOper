@@ -1,0 +1,4 @@
+	addmenu(menu=["$APARSEAR['nombremenu']",
+	,,200,1,"",style1,,"left",effect,,,,,,,,,,,,
+	$APARSEAR['listaitems']
+	])

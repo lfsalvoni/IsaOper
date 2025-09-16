@@ -1,0 +1,31 @@
+<form name="pag_comprobantes" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Sucursal:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Tipo de Comprobante:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['TIPOCOMP'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Proveedor:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['PROVEEDOR']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Fecha Desde: </td>
+      <td colspan="4" class="celdatextoresaltado"> $APARSEAR['FECHA_DESDE'] Fecha Hasta: $APARSEAR['FECHA_HASTA']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Salida:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['SALIDA']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+    </tr>
+  </table>
+  $APARSEAR['SCRIPT_COMBOS']
+</form>

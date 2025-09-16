@@ -1,0 +1,39 @@
+<form name="cotizacion" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td colspan="3"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Nro. Cotización:</td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['ID_OPERACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Cliente:</td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['CLIENTE'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Buque: </td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['BUQUE']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Puerto: </td>
+      <td colspan="2" class="celdatextoresaltado"> $APARSEAR['PUERTO']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Entrada Real: </td>
+      <td class="celdatexto">$APARSEAR['ENTRADA_REAL'] </td>
+      <td class="celdatexto"><div align="left">$APARSEAR['HORA_ENTRADA_REAL']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Salida Real:</td>
+      <td class="celdatexto">$APARSEAR['SALIDA_REAL']</td>
+      <td class="celdatexto"><div align="left">$APARSEAR['HORA_SALIDA_REAL'] </div></td>
+    </tr>
+    <tr valign="bottom">
+      <td height="50" colspan="3"><div align="center">$APARSEAR['TABLA']</div></td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="3" class="celdatextoresaltado">$APARSEAR['BOTON']</td>
+    </tr>
+  </table>
+</form>

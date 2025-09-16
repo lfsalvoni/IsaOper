@@ -1,0 +1,48 @@
+<form name="addcertificados" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']" ENCTYPE="multipart/form-data">
+  <table border="0" cellpadding="5">
+<tr>
+      <td colspan="2"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+     <tr>
+      <td width="25%" class="celdatextoresaltado">Nombre: $APARSEAR['NOMBRE']</td>
+      <td width="25%" class="celdatextoresaltado">CF: $APARSEAR['COEFICIENTE_FISCAL']</td>
+    </tr>
+    <tr>
+      <td width="25%" class="celdatextoresaltado">Size: $APARSEAR['SIZE']</td>  
+      <td width="25%" class="celdatextoresaltado">Calado: $APARSEAR['CALADO']</td> 
+    </tr>
+    <tr>
+      <td width="25%" class="celdatextoresaltado">Dwt: $APARSEAR['DWT']</td>
+      <td width="25%" class="celdatextoresaltado">Tonel: $APARSEAR['TONEL']</td> 
+    </tr>  
+    <tr>
+      <td height="29" colspan="4" class="celdatextoresaltado"><hr></td>
+    </tr>
+    <tr>
+      <td colspan="4" class="celdatextoresaltado"><div align="center">$APARSEAR['TABLA_CERTIFICADOS']</div></td>
+    </tr>
+    <tr>
+      <td colspan="4" class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Categoria:</td>
+      <td class="celdatextoresaltado">$APARSEAR['ID_TIPO_CERTIFICADO']</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Observaciones:</td>
+      <td class="celdatextoresaltado">$APARSEAR['OBSERVACION']</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+      <td class="celdatextoresaltado">&nbsp;</td>
+    </tr>
+    <tr>
+      <td><div align="left">
+        <input type="file" name="archmov"/>
+      </div></td>
+    </tr>
+   <tr valign="bottom">
+        <td colspan="4" height="50"><div align="center"><span class="celdatextoresaltado">$APARSEAR['BOTON_VIEW'] $APARSEAR['BOTON']</span></div>
+  </tr>
+  </table>
+</form>

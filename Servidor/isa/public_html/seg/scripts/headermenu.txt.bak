@@ -1,0 +1,98 @@
+<script language="JavaScript">
+<!--
+
+menunum=0;menus=new Array();_d=document;function addmenu(){menunum++;menus[menunum]=menu;}function dumpmenus(){mt="<script language=javascript>";for(a=1;a<menus.length;a++){mt+=" menu"+a+"=menus["+a+"];"}mt+="<\/script>";_d.write(mt)}
+
+if(navigator.appVersion.indexOf("MSIE 6.0")>0)
+{
+	effect = "Fade(duration=0.2);Alpha(style=0,opacity=88);Shadow(color='#777777', Direction=135, Strength=5)"
+}
+else
+{
+	effect = "Shadow(color='#777777', Direction=135, Strength=5)"
+}
+
+
+timegap=500
+followspeed=5
+followrate=40
+suboffset_top=10;
+suboffset_left=100;
+
+styleprinc=[
+"FFFFFF", //color de la letra
+"2B5460", //color de fondo general
+"FFFFFF", //color de fondo de la letra con mouseover
+"009900", //color de fondo de la celda con mouseover
+"FEF5E0", //color de fondo de las celdas
+12,
+"italic",
+"bold",
+"Verdana, Arial, Helvetica, sans-serif",
+3,
+,
+,
+"FEF5E0",
+"000066",
+"FFFFFF",
+"006E9A", // Color de fondo de la celda del item actual
+,
+"ffffff",
+"000066",
+"FFFFFF", // Color de borde de la celda
+]
+
+style1=[
+"FFFFFF", //color de la letra
+"2B5460", //color de fondo general
+"FFFFFF", //color de fondo de la letra con mouseover
+"009900", //color de fondo de la celda con mouseover
+"FEF5E0", //color de fondo de las celdas
+11,
+"normal",
+"bold",
+"Verdana, Arial, Helvetica, sans-serif",
+3,
+,
+,
+"FEF5E0",
+"000066",
+"FFFFFF",
+"006E9A", // Color de fondo de la celda del item actual
+,
+"ffffff",
+"000066",
+"FFFFFF", // Color de borde de la celda
+]
+
+
+addmenu(menu=[
+"mainmenu",
+112, //Pixel de Inicio desde el angulo superior izquierdo
+0,   //Margen (derecho e izquierdo) en Pixels 
+90,  //Ancho de Cada Celda en Pixels
+0,   //Margen (arriba y abajo) en Pixels 
+,
+styleprinc,
+1,
+"center",
+,
+,
+1,
+,
+,
+,
+,
+,
+,
+,
+,
+,
+,"Menu","show-menu=programas",,"",1
+,"Preferencias","/cgi-bin/seg/seg_preferencias.cgi",,"Modifica la configuración del Usuario.",1
+,"Imprimir","javascript:window.print();",,"Imprime la pantalla.",1
+,"Salir","/cgi-bin/seg/seg_logout.cgi",,"Desconecta al usuario del sistema.",1
+,"Ayuda","#",,"",1
+,"Acerca de","#",,"",1
+])
+

@@ -1,0 +1,36 @@
+<link rel="stylesheet" href="/share/scripts/jquery-ui.structure.css">
+<link rel="stylesheet" href="/share/scripts/jquery-ui.theme.css">
+<script src="/share/scripts/jquery.js"></script>
+<script src="/share/scripts/jquery-ui.js"></script>
+<form name="additemTalonario2" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="5">
+    <tr>
+      <td><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+	   <tr>
+       <td colspan="4" class="celdatextoresaltado"></td>
+    </tr>
+      <tr>
+      <td class="celdatextoresaltado">Client:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['CLIENTE'] </td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Item:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_ITEM'] </td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Currency:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_MONEDA'] </td>
+    </tr>
+	<!--tr>
+      <td class="celdatextoresaltado">Metric:</td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_UMED'] </td>
+    </tr-->
+	<tr>
+       <td colspan="5" class="celdatextoresaltado">$APARSEAR['TABLA_PRECIOS']</td>
+    </tr>
+      <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['BOTON']</td>
+    </tr>
+  </table>
+</form>

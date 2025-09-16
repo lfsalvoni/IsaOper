@@ -1,0 +1,325 @@
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css"/>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+<script type="text/javascript" src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+    
+<form name="recas_navi" method="post" action="$APARSEAR['ACTION_FORM']" style="width: 100%;">
+  <div id="validation-dialog" title="Faltan datos" style="display:none;">
+    <p>Para subir una recalada, hay que completar todos los campos.</p>
+  </div>
+  <div id="dialog-confirm" title="Confirmación" style="display: none;">
+    <p></p>
+  </div>
+  <table border="0" width = "70%" cellpadding="2">
+    <tr>
+        <td colspan="4" style="padding-bottom: 40px;padding-top: 40px;"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Crucero </td>
+      <td colspan="2" class="celdatextoresaltado">  
+            <div style="display: flex; align-items: center;">
+                $APARSEAR['BUQUE']
+                <a href="/cgi-bin/ope/ope_buques.cgi?action=alta" 
+                target="_blank" 
+                title="Agregar nuevo crucero" 
+                style="margin-left: 5px; font-size: 16px;" 
+                onclick="abrirVentanaBuque(this.href); return false;">
+                 <i class='fa fa-plus-square' style='color: rgb(19, 154, 1)'></i>
+             </a>
+             
+
+            </div>
+      </td>
+    </tr>
+    <tr>
+        <td class="celdatextoresaltado">Nro de Recalada</td>
+        <td colspan="2" class="celdatextoresaltado">$APARSEAR['NRO_EXT_OPE'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Puerto</td>
+      <td colspan="8" class="celdatextoresaltado">$APARSEAR['PUERTO'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">ETA (dd/mm/aaaa)</td>
+      <td colspan="8" class="celdatextoresaltado">$APARSEAR['ETA'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">ETD (dd/mm/aaaa)</td>
+      <td colspan="8" class="celdatextoresaltado">$APARSEAR['ETD'] </td>
+    </tr>
+    <tr valign="bottom">
+        <td colspan="2" class="celdatextoresaltado" style="padding-top: 40px; padding-bottom: 40px; text-align: center;">$APARSEAR['BOTON']</td>
+    </tr>        
+  </table>
+
+  
+  <input type="hidden" id="buque_name" name="buque_name" value="">
+  <input type="hidden" id="usuario" name="usuario" value="$APARSEAR['USUARIO']">
+</form>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<script>
+
+    function abrirVentanaBuque(url) {
+        const buqueWindow = window.open(url, '_blank');
+        const interval = setInterval(() => {
+            if (buqueWindow.closed) {
+                clearInterval(interval);
+                location.reload();
+            }
+        }, 1000);
+    }
+
+    window.onpageshow = function() {
+        $('#pais, #puerto, #buque').select2({
+            width: '100%'
+        });
+
+        $('#pais, #puerto, #buque').on('select2:open', function() {
+            document.querySelector('.select2-search__field').focus();
+        });
+
+        $('#buque').change(function() {
+            $('#buque_name').val($('#buque option:selected').text());
+        });
+
+        $('#eta').datepicker({
+            dateFormat: 'dd/mm/yy',
+            changeMonth: true,
+            changeYear: true,
+            yearRange: "c-10:c+10",
+            showButtonPanel: true
+        });
+
+        $('#etd').datepicker({
+            dateFormat: 'dd/mm/yy',
+            changeMonth: true,
+            changeYear: true,
+            yearRange: "c-10:c+10",
+            showButtonPanel: true
+        });
+
+        $('#eta, #etd').attr('autocomplete', 'off');
+
+        function validarCampos() {
+            console.log("Entering validarCampos function"); 
+
+            if ($('#nro_ext_ope').length) {
+                console.log("Campo nro_ext_ope encontrado");
+            } else {
+                console.error("Campo nro_ext_ope no encontrado");
+            }
+            
+            if ($('#buque').length) {
+                console.log("Campo buque encontrado");
+            } else {
+                console.error("Campo buque no encontrado");
+            }
+            
+            if ($('#pais').length) {
+                console.log("Campo pais encontrado");
+            } else {
+                console.error("Campo pais no encontrado");
+            }
+            
+            if ($('#puerto').length) {
+                console.log("Campo puerto encontrado");
+            } else {
+                console.error("Campo puerto no encontrado");
+            }
+            
+            if ($('#eta').length) {
+                console.log("Campo eta encontrado");
+            } else {
+                console.error("Campo eta no encontrado");
+            }
+            
+            if ($('#etd').length) {
+                console.log("Campo etd encontrado");
+            } else {
+                console.error("Campo etd no encontrado");
+            }
+
+            let nro_ext_ope = $('#nro_ext_ope').val() ? $('#nro_ext_ope').val().trim() : '';
+            let buque = $('#buque').val() ? $('#buque').val().trim() : '';
+            let pais = $('#pais').val() ? $('#pais').val().trim() : '';
+            let puerto = $('#puerto').val() ? $('#puerto').val().trim() : '';
+            let eta = $('#eta').val() ? $('#eta').val().trim() : '';
+            let etd = $('#etd').val() ? $('#etd').val().trim() : '';
+
+            console.log("Valor de nro_ext_ope:", nro_ext_ope);
+            console.log("Valor de buque:", buque);
+            console.log("Valor de pais:", pais);
+            console.log("Valor de puerto:", puerto);
+            console.log("Valor de eta:", eta);
+            console.log("Valor de etd:", etd);
+
+            if (!nro_ext_ope || !buque || !puerto || !eta || !etd) {
+                $('#validation-dialog').dialog("open");
+                console.log("Validation failed - campos vacíos");
+                return false; 
+            }
+            // Valida que el nro de ope empiece con N, h, l o q y que siga con 5 numeros
+            if (!/^[NHLQ][0-9]{5}$/.test(nro_ext_ope)) {
+                $('#validation-dialog').find("p").text("El campo Nro de Recalada debe comenzar con N, H, L o Q, seguido de 5 números.");
+                $('#validation-dialog').dialog("open");
+                console.log("Validation failed - nro_ext_ope no cumple con el patrón requerido");
+                return false;
+            }
+
+            console.log("Validation passed - todos los campos están completos");
+            return true; 
+        }
+
+        $('#validation-dialog').dialog({
+            autoOpen: false,
+            modal: true,
+            buttons: {
+                "Cerrar": function() {
+                    $(this).dialog("close");
+                }
+            }
+        });
+
+        $('#boton').click(function(event) {
+            if (!validarCampos()) {
+                event.preventDefault(); 
+            } else {
+                $('form[name="recas_navi"]').submit(); 
+            }
+        });
+
+        $('.delete_button').click(function() {
+            const url = $(this).data('url');
+            const nroExtOpe = url.match(/nro_ext_ope=([^&]*)/)?.[1] || 'sin número';
+            $('#dialog-confirm p').text(`Eliminar la recalada ${nroExtOpe}?`);
+            $('#dialog-confirm').dialog({
+                resizable: false,
+                height: "auto",
+                width: 400,
+                modal: true,
+                buttons: {
+                    "Sí, eliminar": function() {
+                        window.location.href = url;
+                        $(this).dialog("close");
+                    },
+                    "Cancelar": function() {
+                        $(this).dialog("close");
+                    }
+                }
+            });
+        });
+
+        $('.edit_button').click(function() {
+            const form = $('form[name="recas_navi"]');
+            $('html, body').animate({ scrollTop: 0 }, 'slow');
+
+            const nro_ext_ope = $(this).data('nro_ext_ope');
+            const buque = $(this).data('id_buque');
+            const pais = $(this).data('country');
+            const puerto = $(this).data('port');
+            const eta = $(this).data('eta');
+            const etd = $(this).data('etd');
+            const id_reca = $(this).data('id_reca');
+
+            form.attr('action', '/cgi-bin/ope/ope_recas_navi.cgi?action=update_reca');
+            $('#boton').val('Modificar').addClass('edit-mode').css('margin-left', '10px');
+
+            $('#nro_ext_ope').val(nro_ext_ope).prop('readonly', true).css('background-color', '#e9e9e9');
+            $('#buque').val(buque).trigger('change');
+            $('#pais').val(pais).trigger('change');
+            $('#puerto').val(puerto).trigger('change');
+                
+            // Convertir eta y etd al formato dd/mm/yyyy
+            var eta_formatted = formatToDDMMYYYY(eta);
+            var etd_formatted = formatToDDMMYYYY(etd);
+            $('#eta').val(eta_formatted);
+            $('#etd').val(etd_formatted);
+
+            if (!$('#id_reca').length) {
+                $('<input>').attr({
+                    type: 'hidden',
+                    id: 'id_reca',
+                    name: 'id_reca',
+                    value: id_reca
+                }).appendTo(form);
+            } else {
+                $('#id_reca').val(id_reca);
+            }
+
+            if (!$('#cancel_button').length) {
+                $('<input type="button" id="cancel_button" value="Cancelar" class="botonform">').insertBefore('#boton');
+                
+                $('#cancel_button').click(function() {
+                    form.attr('action', '/cgi-bin/ope/ope_recas_navi.cgi?action=insert_reca');
+                    $('#boton').val('Crear').removeClass('edit-mode');
+                    
+                    $('#nro_ext_ope, #buque, #pais, #puerto, #eta, #etd').val('');
+                    $('#nro_ext_ope').prop('readonly', false).css('background-color', ''); // Vuelve al color original
+                    
+                    $('#buque, #pais, #puerto').trigger('change');
+                    $('#id_reca').remove();
+                    $(this).remove();
+                });
+            }
+        });
+
+        function formatearFechaReal(valor) {
+            // Elimina todo lo que no sea digito
+            valor = valor.replace(/\D/g, '');
+
+            // Inserta la primera barra después de los dos primeros numeros
+            if (valor.length > 2) {
+                valor = valor.substring(0,2) + '/' + valor.substring(2);
+            }
+            // Inserta la segunda barra despues del mes
+            if (valor.length > 5) {
+                valor = valor.substring(0,5) + '/' + valor.substring(5);
+            }
+            // Limita la longitud máxima a 10 caracteres (dd/mm/yyyy)
+            if (valor.length > 10) {
+                valor = valor.substring(0,10);
+            }
+            return valor;
+        }
+
+        $('#eta, #etd').on('input', function() {
+            const valorFormateado = formatearFechaReal($(this).val());
+            $(this).val(valorFormateado);
+        });
+
+
+
+    };
+</script>
+
+
+
+<script type="text/javascript">
+function validateForm() {
+    var selectElement = document.getElementById('country'); 
+    if (selectElement.value === '') {
+        alert('Debe seleccionar el país');
+        return false; 
+    }
+    return true; 
+}
+
+
+document.forms['alta_cod_clasif'].onsubmit = function() {
+    return validateForm();
+};
+
+function formatToDDMMYYYY(dateString) {
+    // pongo la fecha que recibo en formato dd/mm/aaaa
+    var datePart = dateString.split(" ")[0];
+    var parts = datePart.split("-");
+    if (parts.length === 3) {
+        return parts[2] + "/" + parts[1] + "/" + parts[0];
+    }
+    return dateString;
+}
+</script>

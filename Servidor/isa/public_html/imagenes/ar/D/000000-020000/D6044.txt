@@ -1,0 +1,5 @@
+ALTER TABLE [dbo].[LoadOrder] ALTER COLUMN [Quantity] [decimal](18, 3) NOT NULL
+GO
+
+ALTER TABLE [dbo].[LoadOrderLog] ALTER COLUMN [Quantity] [decimal](18, 3) NOT NULL
+GO

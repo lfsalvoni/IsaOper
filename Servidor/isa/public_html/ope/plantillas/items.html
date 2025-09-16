@@ -1,0 +1,112 @@
+<link rel="stylesheet" href="/share/scripts/jquery-ui.structure.css">
+<link rel="stylesheet" href="/share/scripts/jquery-ui.theme.css">
+<script src="/share/scripts/jquery.js"></script>
+<script src="/share/scripts/jquery-ui.js"></script>							   
+<form name="abm_item" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table width="100%" border="0" cellpadding="5">
+    <tr>
+      <td colspan="2"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td colspan="2"><div align="center"><span class="mensajeerror">$APARSEAR['TXT_BOTONERA']</span></div></td>
+    </tr>
+    <tr>
+      <td width="14%" class="celdatextoresaltado">Sucursal:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+    </tr>
+    <tr>
+      <td width="14%" class="celdatextoresaltado"><p>Item:</p></td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['ID_ITEM']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Nombre:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['DESCRIPCION']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Subrubro:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['ID_SUB_RUBRO']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Tipo:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['ID_TIPO']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Unidad:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['ID_UNIDAD']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Forma de calculo:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['FORMA_CALCULO']</td>
+    </tr>
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Formula:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['FORMULA']</td>
+    </tr>
+         <tr>
+      <td width="14%" class="celdatextoresaltado">Calculo por default:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['CALCULA_X_DEFAULT']</td>
+    </tr>
+
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Cantidad por default:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['CANT_X_DEFAULT']</td>
+    </tr>
+
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Estado:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['ID_ESTADO']</td>
+    </tr>
+
+     <tr>
+      <td width="14%" class="celdatextoresaltado">Tipo de facturacion:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['ID_TIPO_FACTURACION']</td>
+    </tr> 
+
+		 
+																				  
+		$APARSEAR['TITULO_VOUCHER']<br><br>$APARSEAR['DETALLE_VOUCHER']
+		 
+	 <tr>
+      <td width="14%" class="celdatextoresaltado">Bonificable:</td>
+      <td width="86%" class="celdatextoresaltado">$APARSEAR['BONIFICABLE']</td>
+    </tr>
+	<tr>
+      <td width="14%" class="celdatextoresaltado">$APARSEAR['NOMBRES_X_CLIENTE']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado"><div align="center">$APARSEAR['BOTON']</div></td>
+    </tr>
+    <tr valign="bottom">
+      <td height="50" colspan="2"><div align="center">
+        <div align="center">$APARSEAR['SCRIPT_COMBOS']</div>
+      </div></td>
+    </tr>
+  </table>
+</form>
+<script type="text/javascript">
+
+	function reloadGrillaPuertos () {
+		
+		
+		$("#grilla_puertos").html("<img src='/std/grafs/botones/loading.gif' alt='loading...' />");
+
+		$('#grilla_puertos').load("ope_items.cgi?action=actualizarGrillaPuertos&id_sucursal="+$( "#id_sucursal" ).val()+" #grilla" );
+		
+	}
+
+</script>		 
+
+<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script>
+	$(document).ready(function() {
+		$('#id_item').select2();
+
+	});
+	
+	window.onpageshow = function() { 
+		$('#id_item').select2();
+
+	};
+</script>	 

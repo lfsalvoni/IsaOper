@@ -1,0 +1,64 @@
+<form name="cotizarpuerto" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table border="0" cellpadding="7">
+    <tr>
+      <td colspan="7"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Nro. Quotation:</td>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['ID_OPERACION']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Sucursal:</td>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['ID_SUCURSAL']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Client:</td>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['CLIENTE'] </td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Vessel: </td>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['BUQUE']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Country:</td>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['ID_PAIS']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Port: </td>
+      <td colspan="6" class="celdatextoresaltado"> $APARSEAR['ID_PUERTO'] $APARSEAR['ID_TERMINAL']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Type of Cargo: </td>
+      <td colspan="2" class="celdatextoresaltado">$APARSEAR['TIPO_CARGA']</td>
+      <td class="celdatextoresaltado">Quantity(tn.):</td>
+      <td class="celdatextoresaltado">$APARSEAR['TN_CARGA']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Arrival: </td>
+      <td class="celdatexto">$APARSEAR['ENTRADA'] </td>
+      <td class="celdatexto"><div align="left">$APARSEAR['HORA_ENTRADA']</div></td>
+	  <td class="celdatextoresaltado">U. Mesure: </td>
+	  <td class="celdatextoresaltado"> $APARSEAR['CB_MEDIDA']</td>
+      <td class="celdatextoresaltado">Arrival Draft: </td>
+      <td class="celdatexto"> $APARSEAR['ARRIVAL_DRAFT']</td>
+    </tr>
+    <tr>
+      <td class="celdatextoresaltado">Departure:</td>
+      <td class="celdatexto">$APARSEAR['SALIDA']</td>
+      <td colspan="3" class="celdatexto"><div align="left">$APARSEAR['HORA_SALIDA'] </div></td>
+      <td class="celdatextoresaltado">Sailing Draft: </td>
+      <td class="celdatexto">  $APARSEAR['SAILING_DRAFT']</td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Anchorage: </td>
+      <td colspan="6" class="celdatextoresaltado">$APARSEAR['FONDEO']</td>
+    </tr>
+    <tr valign="bottom">
+      <td height="50" colspan="7"><div align="center">$APARSEAR['TABLA']</div></td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="7" class="celdatextoresaltado">$APARSEAR['BOTON']</td>
+    </tr>
+  </table>
+</form>
+$APARSEAR['SCRIPT_COMBOS']

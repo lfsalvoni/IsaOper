@@ -1,0 +1,45 @@
+<link rel="stylesheet" href="/share/scripts/jquery-ui.structure.css">
+<link rel="stylesheet" href="/share/scripts/jquery-ui.theme.css">
+
+<form name="parambuques" id="parambuques" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+<div align="center">$APARSEAR['TXT_ERRORES']<br><br></div>
+$APARSEAR['PARAM_TABLE'] 
+<br><br>
+<div align="center">$APARSEAR['BOTON']</div>
+</form>
+
+<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>
+
+<script>
+
+	function edit_size (id_size){
+	
+		$('#eslora_hasta_'+id_size).prop('disabled', false);
+		$('#eslora_hasta_'+id_size).css("background-color","#FFFFFF");
+		$('#eslora_desde_'+id_size).prop('disabled', false);
+		$('#eslora_desde_'+id_size).css("background-color","#FFFFFF");
+		$('#manga_hasta_'+id_size).prop('disabled', false);
+		$('#manga_hasta_'+id_size).css("background-color","#FFFFFF");
+		$('#manga_desde_'+id_size).prop('disabled', false);
+		$('#manga_desde_'+id_size).css("background-color","#FFFFFF");
+		$('#puntal_hasta_'+id_size).prop('disabled', false);
+		$('#puntal_hasta_'+id_size).css("background-color","#FFFFFF");
+		$('#puntal_desde_'+id_size).prop('disabled', false);
+		$('#puntal_desde_'+id_size).css("background-color","#FFFFFF");
+		$('#calado_hasta_'+id_size).prop('disabled', false);
+		$('#calado_hasta_'+id_size).css("background-color","#FFFFFF");
+		$('#calado_desde_'+id_size).prop('disabled', false);
+		$('#calado_desde_'+id_size).css("background-color","#FFFFFF");
+		$('#tonel_hasta_'+id_size).prop('disabled', false);
+		$('#tonel_hasta_'+id_size).css("background-color","#FFFFFF");
+		$('#tonel_desde_'+id_size).prop('disabled', false);
+		$('#tonel_desde_'+id_size).css("background-color","#FFFFFF");
+		$('#gross_hasta_'+id_size).prop('disabled', false);
+		$('#gross_hasta_'+id_size).css("background-color","#FFFFFF");
+		$('#gross_desde_'+id_size).prop('disabled', false);
+		$('#gross_desde_'+id_size).css("background-color","#FFFFFF");
+
+		$('#id_size_'+id_size).prop('disabled', false);
+
+	}
+</script>

@@ -1,0 +1,41 @@
+<link href="../share/estilos.css" rel="stylesheet" type="text/css">
+<form name="liquidarcopia" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+  <table width="85%" border="0" cellpadding="0">
+    <tr>
+      <td colspan="5"><div id="errores" class="mensajeerror">$APARSEAR['TXT_ERRORES']</div></td>
+    </tr>
+    <tr valign="top">
+      <td width="15%" ><div align="left"> <strong>Operacion: </strong></div></td>
+      <td width="85%" ><div align="left"> $APARSEAR['NRO_EXT_OPERACION'] </div></td>
+    </tr>
+    <tr valign="top">
+      <td align="left" ><strong>Sucursal:</strong></td>
+      <td align="left" >$APARSEAR['ID_SUCURSAL'] </td>
+    </tr>
+	<tr valign="top">
+      <td align="left" ><strong>Cliente:</strong></td>
+      <td align="left" >$APARSEAR['CLIENTE'] </td>
+    </tr>
+	<tr valign="top">
+      <td align="left" ><strong>Cotizacion:</strong></td>
+      <td align="left" >$APARSEAR['ID_COTIZACION'] </td>
+    </tr>
+	<tr valign="top">
+      <td align="left" ><strong>Comentario Cliente:</strong></td>
+      <td align="left" >$APARSEAR['COMMENT_CLIENTE'] </td>
+    </tr>
+	<tr>
+	  <td class="celdatextoresaltado">$APARSEAR['TITULO_DEPTO_CLI'] </td>
+      <td width="391" colspan="-2" class="celdatextoresaltado">$APARSEAR['DEPTO_CLI'] </td>
+    </tr>
+    <tr valign="top">
+      <td colspan="2" align="left" >&nbsp;</td>
+    </tr>
+    <tr valign="top">
+      <td colspan="2" align="left" >$APARSEAR['LISTADO_GENERICO']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="2" class="celdatextoresaltado"><div  align="center" >$APARSEAR['BOTON']$APARSEAR['SCRIPT_COMBOS_CLIENTE']</div></td>
+    </tr>
+  </table>
+</form>

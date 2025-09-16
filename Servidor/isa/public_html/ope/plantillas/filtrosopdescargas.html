@@ -1,0 +1,35 @@
+<form name="filtros" method="post" $APARSEAR['VALIDACIONES'] action="$APARSEAR['ACTION_FORM']">
+	  <table border="0" cellpadding="5">
+   
+    <tr>
+      <td class="celdatextoresaltado">Nro de Operacion: </td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['ID_OPERACION']</td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Tipo de Imagen: </td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['TIPO_IMAGEN']</td>
+    </tr>
+	<tr>
+      <td class="celdatextoresaltado">Tipo de comprobante: </td>
+      <td colspan="4" class="celdatextoresaltado">$APARSEAR['TIPO_COMP']</td>
+    </tr>
+    <tr valign="bottom">
+      <td colspan="5" class="celdatextoresaltado">$APARSEAR['BOTON']</td>
+    </tr>
+  </table>
+</form>
+
+<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+<script>
+	$(document).ready(function() {
+		$('#id_operacion').select2();
+		
+	});
+	
+	window.onpageshow = function() { 
+		$('#id_operacion').select2();
+	};
+</script>
